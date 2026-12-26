@@ -1,0 +1,48 @@
+{
+  "envelope": "patchbay.module/1",
+  "id": "photoshop-20261223",
+  "section": "photoshop",
+  "releaseDate": "2026-12-23",
+  "displayName": "Adobe Photoshop Software Module · 2026-12-23",
+  "publisher": {
+    "id": "patchbay-community",
+    "name": "Patchbay Community"
+  },
+  "requires": {
+    "framework": {
+      "id": "genp.filepatch",
+      "api": ">=1.0.0 <2.0.0"
+    },
+    "payloadSchema": "genp.filepatch.profile-pack/1"
+  },
+  "targetKinds": [
+    "file.pe",
+    "file.text"
+  ],
+  "targetPlatform": "win-x64",
+  "apps": [
+    {
+      "id": "adobe.photoshop",
+      "name": "Adobe Photoshop",
+      "builds": [
+        "28.0.0.20",
+        "27.11.0.26",
+        "28.2.0.3771",
+        "28.2.0.3774",
+        "28.0.1.8",
+        "28.1.0.12"
+      ]
+    }
+  ],
+  "payload": {
+    "entry": "payload/pack.json"
+  },
+  "files": [
+    {
+      "path": "payload/pack.json",
+      "sha256": "8dc09857819d04332d3a24118d0f0ac2b1e0732f9abf6a0187c1752a997588b4",
+      "size": 45779
+    }
+  ],
+  "createdUtc": "2026-12-26T15:35:32Z"
+}

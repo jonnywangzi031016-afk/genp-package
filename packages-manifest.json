@@ -1,0 +1,201 @@
+{
+  "product": "Adobe-package",
+  "version": "0.1.0",
+  "builtUtc": "2026-12-26T15:37:48.264668+00:00",
+  "kind": "separate-frameworks-and-software-modules",
+  "moduleClassification": "software-name",
+  "catalogRevision": 43,
+  "profileCount": 64,
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 2917,
+      "sha256": "e03d41bdcddabb6c40ba5d3d7e28c00a667b3fbcc17351683fc75060f783a6b9"
+    },
+    {
+      "file": "frameworks/genp.filepatch-1.0.0-win-x64.pbfw",
+      "bytes": 95736,
+      "sha256": "db11d21070eaa7f9754ce62cb366e1584ec11dd819da01da7ca04d00d7e30157"
+    },
+    {
+      "file": "frameworks/genp.filepatch/win-x64/1.0.0/bin/GenP.Framework.FilePatch.deps.json",
+      "bytes": 909,
+      "sha256": "c86eb4fa90852f252995b2e126a47aaaf85b54ac8827fa5fb4c6be5776280f4f"
+    },
+    {
+      "file": "frameworks/genp.filepatch/win-x64/1.0.0/bin/GenP.Framework.FilePatch.dll",
+      "bytes": 91136,
+      "sha256": "856b872f22963695900bd8bef69127ccd642d9b2c2991c60371b801047472df6"
+    },
+    {
+      "file": "frameworks/genp.filepatch/win-x64/1.0.0/bin/GenP.Framework.FilePatch.pdb",
+      "bytes": 27764,
+      "sha256": "0127b379bdb077b1b6e4d47649832038355ad2e458b89b82db90036e7768f743"
+    },
+    {
+      "file": "frameworks/genp.filepatch/win-x64/1.0.0/bin/Patchbay.Host.Abstractions.dll",
+      "bytes": 82432,
+      "sha256": "b7d32eec393a269aea9a66e21975ef83088c7034910d2f3ec52611fe6822e907"
+    },
+    {
+      "file": "frameworks/genp.filepatch/win-x64/1.0.0/bin/Patchbay.Host.Abstractions.pdb",
+      "bytes": 22652,
+      "sha256": "ccc344e48e519c0a293ae733f3534bd31df424ca54440b8d1a9d027b51cac9a6"
+    },
+    {
+      "file": "frameworks/genp.filepatch/win-x64/1.0.0/framework.json",
+      "bytes": 3356,
+      "sha256": "b913c5e2d25b9bc99c4e450c81668c5a0db1bfd893d9b390d449e87de9b2ee43"
+    },
+    {
+      "file": "modules/genp.filepatch-acrobat-20261223-win-x64.pbmd",
+      "bytes": 2000,
+      "sha256": "704fb1c0966555660dd7e82f3037afe984ba7611c9313ade16274d1077a71699"
+    },
+    {
+      "file": "modules/genp.filepatch-after-effects-20261223-win-x64.pbmd",
+      "bytes": 4281,
+      "sha256": "0fe03257a7902d3738831d9aa5897af0847eae348721a245a1d2eed2ec1785b9"
+    },
+    {
+      "file": "modules/genp.filepatch-bridge-20261223-win-x64.pbmd",
+      "bytes": 1346,
+      "sha256": "fac33f2fa915e677a54de07c29db16804e338408bb22bd1396feb4d12a1054f2"
+    },
+    {
+      "file": "modules/genp.filepatch-creative-cloud-20261223-win-x64.pbmd",
+      "bytes": 5704,
+      "sha256": "5a081239580837b150596b55da755d850088a9758660401cda6ea4a156962dc1"
+    },
+    {
+      "file": "modules/genp.filepatch-illustrator-20261223-win-x64.pbmd",
+      "bytes": 4203,
+      "sha256": "e2a261ba272052d234f5d833516887edb8ef239d9569e5788e830b3a754a29f1"
+    },
+    {
+      "file": "modules/genp.filepatch-indesign-20261223-win-x64.pbmd",
+      "bytes": 4045,
+      "sha256": "4f8cf03fbac8f9ed0d7a1ace743c6a7d15ad12c89a67e6a4b50a9538257c5167"
+    },
+    {
+      "file": "modules/genp.filepatch-lightroom-20261223-win-x64.pbmd",
+      "bytes": 3110,
+      "sha256": "447e30bb244b4f0bb6ded79cc701040551cda09404a4191b19bc24936511b543"
+    },
+    {
+      "file": "modules/genp.filepatch-media-encoder-20261223-win-x64.pbmd",
+      "bytes": 4303,
+      "sha256": "cf845c11220071700176ec96d0826ab2f77840664cfe76475e9ea1aac512b0a5"
+    },
+    {
+      "file": "modules/genp.filepatch-photoshop-20261223-win-x64.pbmd",
+      "bytes": 6361,
+      "sha256": "7bb75b8cd44020ac7b089c93c388adb534899f9210ccd459362bcaac35c9d861"
+    },
+    {
+      "file": "modules/genp.filepatch-premiere-pro-20261223-win-x64.pbmd",
+      "bytes": 4857,
+      "sha256": "0f97b6b43257fc57c6c7237e77adfdda6ad4380de74a4613fd3db67b484eaf04"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/acrobat-20261223/module.json",
+      "bytes": 900,
+      "sha256": "fb4ddd8f5c5aa0548706de9694c0e41598c5f3cb9d407311acf1427f50de4114"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/acrobat-20261223/payload/pack.json",
+      "bytes": 5510,
+      "sha256": "03cbe562901e812a227d9915c2c3291ba9c41de930b23b07a4eff0c007314b3e"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/after-effects-20261223/module.json",
+      "bytes": 1008,
+      "sha256": "6968402003e7593c8a24d3e2c9ab973395bc34d522849fa44a3ae8f4637121a4"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/after-effects-20261223/payload/pack.json",
+      "bytes": 29676,
+      "sha256": "0355a459bb7f61ced6e3e5623baa1c371e0f01727150370e77f436bd1ed250a5"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/bridge-20261223/module.json",
+      "bytes": 892,
+      "sha256": "70944b3f0ef3cc8ad7aa86b156f1cd15a75e37d5caf11508dcb57c42346ea8a0"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/bridge-20261223/payload/pack.json",
+      "bytes": 1616,
+      "sha256": "cfb05e94dcf84948b630313fd8e01c5b7ed96a165304df3c6b6a4f2bbf3c562e"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/creative-cloud-20261223/module.json",
+      "bytes": 1125,
+      "sha256": "5bedfc64e9e0fe5468bd8553b0e919beeb199ba9a0dfa7d4fffde9af55a7ad1e"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/creative-cloud-20261223/payload/pack.json",
+      "bytes": 25502,
+      "sha256": "fd22e053130fed0c331cee4a1d26c1e843e09a99d15a276f0279cdbb51689965"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/illustrator-20261223/module.json",
+      "bytes": 977,
+      "sha256": "97394914ca3b67aaeb2029fbae9f0bdfc8138d39372829568f5cf4a4aa144252"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/illustrator-20261223/payload/pack.json",
+      "bytes": 23222,
+      "sha256": "06a7bb0c67268df99ca0715a0e0b4d3a5307dd0ed440359889c60696486ccb93"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/indesign-20261223/module.json",
+      "bytes": 984,
+      "sha256": "a4eac25c0349de2e261c454b0673d01cd7c4c854dc7047df99c266deb6199038"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/indesign-20261223/payload/pack.json",
+      "bytes": 25994,
+      "sha256": "8a3c3e7216e000a4be431dd1d431ee15c2daef568f88e0ca0e2478473c56624c"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/lightroom-20261223/module.json",
+      "bytes": 1034,
+      "sha256": "231ec4bb697b47357849d999665b0dbc7e43a2b3f6d90af456d1278137bcf626"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/lightroom-20261223/payload/pack.json",
+      "bytes": 12605,
+      "sha256": "7a5e2000a8347b77152544a7393206000fb5c79b87e21194ab7f4a2b033631ed"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/media-encoder-20261223/module.json",
+      "bytes": 990,
+      "sha256": "bd985cf495aee020181910935365eb88217537a1564f29488f03c09fe4f8f3a9"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/media-encoder-20261223/payload/pack.json",
+      "bytes": 32757,
+      "sha256": "61b37d43c881fbc4a185a7319269fd752b2a42cdaa04896cc3c02eea12c9f973"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/photoshop-20261223/module.json",
+      "bytes": 1034,
+      "sha256": "9ccab1533a77f32c6779a221b18f2636c543d2091f136cdeb8ba544f31dd78f8"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/photoshop-20261223/payload/pack.json",
+      "bytes": 45779,
+      "sha256": "8dc09857819d04332d3a24118d0f0ac2b1e0732f9abf6a0187c1752a997588b4"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/premiere-pro-20261223/module.json",
+      "bytes": 1022,
+      "sha256": "b4a7b423870bc610c9bdcdac2f5647fa3679754fdf383269fe831e57e8ad4ed9"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/premiere-pro-20261223/payload/pack.json",
+      "bytes": 33440,
+      "sha256": "4d42be2f284cc2e404a4f67f2a0fef6d91892fafef0c7a157e606fb2681b402d"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "envelope": "patchbay.module/1",
+  "id": "illustrator-20261223",
+  "section": "illustrator",
+  "releaseDate": "2026-12-23",
+  "displayName": "Adobe Illustrator Software Module · 2026-12-23",
+  "publisher": {
+    "id": "patchbay-community",
+    "name": "Patchbay Community"
+  },
+  "requires": {
+    "framework": {
+      "id": "genp.filepatch",
+      "api": ">=1.0.0 <2.0.0"
+    },
+    "payloadSchema": "genp.filepatch.profile-pack/1"
+  },
+  "targetKinds": [
+    "file.pe",
+    "file.text"
+  ],
+  "targetPlatform": "win-x64",
+  "apps": [
+    {
+      "id": "adobe.illustrator",
+      "name": "Adobe Illustrator",
+      "builds": [
+        "31.0.0.84",
+        "31.1.0.170",
+        "31.0.1.8"
+      ]
+    }
+  ],
+  "payload": {
+    "entry": "payload/pack.json"
+  },
+  "files": [
+    {
+      "path": "payload/pack.json",
+      "sha256": "06a7bb0c67268df99ca0715a0e0b4d3a5307dd0ed440359889c60696486ccb93",
+      "size": 23222
+    }
+  ],
+  "createdUtc": "2026-12-26T15:35:32Z"
+}

@@ -1,0 +1,275 @@
+{
+  "schema": "genp.filepatch.profile-pack/1",
+  "source": "Adobe Lightroom (Classic / CC) software module lightroom-20261223; split from catalog.json revision 43",
+  "profiles": [
+    {
+      "id": "lightroom_classic.exe|16.0.0.13",
+      "fileName": "Lightroom.exe",
+      "pathSuffix": "Adobe Lightroom Classic\\Lightroom.exe",
+      "version": "16.0.0.13",
+      "originalSha256": "20CD0408290FB2043D6DADB28EE69096D76105879FB3AA10475DEAE19E3A53EE",
+      "patchedSha256": "139E1164EA65EA07F820BBCF091C05557320270AD6CA9E7794933CE72439F627",
+      "rules": [
+        {
+          "name": "Banner",
+          "find": "72656C6174696F6E7368697050726F66696C65",
+          "replace": "78656C6174696F6E7368697050726F66696C65"
+        },
+        {
+          "name": "Banner2",
+          "find": "000000000000000072656C6174696F6E",
+          "replace": "000000000000000078656C6174696F6E"
+        },
+        {
+          "name": "CmpEax63",
+          "find": "8B????85C074??83F80674????83????007D",
+          "replace": "C7????0300000083F8067400??83????00EB"
+        },
+        {
+          "name": "LR160LicenseMode",
+          "find": "8987C000000048C787C4000000050000004533FF0FB685480100008887CC000000488B45704889",
+          "replace": "8987C000000048C787C4000000040000004533FF0FB685480100008887CC000000488B45704889"
+        },
+        {
+          "name": "LR160Status402",
+          "find": "FC856800488D0DDD0825010F57C00F1100488908488D4810C70192010000E968040000660F6F056DF12501488D55D8488D4DB8C745C8CC802E00F30F7F45B8E8",
+          "replace": "FC856800488D0DDD0825010F57C00F1100488908488D4810C70100000000E968040000660F6F056DF12501488D55D8488D4DB8C745C8CC802E00F30F7F45B8E8"
+        },
+        {
+          "name": "LR160Status403",
+          "find": "488D0D420825010F57C00F1100488908488D4810C70193010000E9CD030000",
+          "replace": "488D0D420825010F57C00F1100488908488D4810C70100000000E9CD030000"
+        },
+        {
+          "name": "LR160Status404",
+          "find": "BA846800488D0D9B0725010F57C00F1100488908488D4810C70194010000E926030000660F6F057BEC2501488D55D8488D4DB8C745C8D88D3FD9F30F7F45B866",
+          "replace": "BA846800488D0D9B0725010F57C00F1100488908488D4810C70100000000E926030000660F6F057BEC2501488D55D8488D4DB8C745C8D88D3FD9F30F7F45B866"
+        }
+      ],
+      "textRules": [],
+      "evidence": "GenP-v4.2.2.au3: _LightroomClassic160VerifyOutput",
+      "rebaseAnchors": [],
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "appId": "adobe.lightroom"
+    },
+    {
+      "id": "lightroom_classic.exe|15.6.0.2",
+      "fileName": "Lightroom.exe",
+      "pathSuffix": "Adobe Lightroom Classic\\Lightroom.exe",
+      "version": "15.6.0.2",
+      "originalSha256": "CC1C6D366E8C789A9B2B7E01D9B75007BE9EA3377ABA6EEBC3B96A24BE7F4AB3",
+      "patchedSha256": "6158824E128DDD4ACD8778001529B8F571A874FD0A4C8AD4CB1BFDCC37C87A03",
+      "rules": [
+        {
+          "name": "Banner",
+          "find": "72656C6174696F6E7368697050726F66696C65",
+          "replace": "78656C6174696F6E7368697050726F66696C65"
+        },
+        {
+          "name": "Banner2",
+          "find": "000000000000000072656C6174696F6E",
+          "replace": "000000000000000078656C6174696F6E"
+        },
+        {
+          "name": "CmpEax63",
+          "find": "8B????85C074??83F80674????83????007D",
+          "replace": "C7????0300000083F8067400??83????00EB"
+        },
+        {
+          "name": "LR156LicenseMode",
+          "find": "8987C000000048C787C4000000050000004533FF0FB685480100008887CC000000488B45704889",
+          "replace": "8987C000000048C787C4000000040000004533FF0FB685480100008887CC000000488B45704889"
+        },
+        {
+          "name": "LR156Status403",
+          "find": "488D0D120725010F57C00F1100488908488D4810C70193010000E9CD030000",
+          "replace": "488D0D120725010F57C00F1100488908488D4810C70100000000E9CD030000"
+        }
+      ],
+      "textRules": [],
+      "evidence": "GenP-v4.2.2.au3: _LightroomClassic156VerifyOutput",
+      "rebaseAnchors": [],
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "appId": "adobe.lightroom"
+    },
+    {
+      "id": "lightroom_classic.exe|16.0.1.1",
+      "fileName": "Lightroom.exe",
+      "pathSuffix": "Adobe Lightroom Classic\\Lightroom.exe",
+      "version": "16.0.1.1",
+      "originalSha256": "BF633604E036D259670511971F12F681D81A9DF6186D2C594005E88A05E905FB",
+      "patchedSha256": "43355F06CCA8B2D9AC69B0C1D99BF9A804777A3C89E49FC5CC1B9D2F3FFBFFB0",
+      "rules": [
+        {
+          "name": "Banner",
+          "find": "72656C6174696F6E7368697050726F66696C65",
+          "replace": "78656C6174696F6E7368697050726F66696C65"
+        },
+        {
+          "name": "Banner2",
+          "find": "000000000000000072656C6174696F6E",
+          "replace": "000000000000000078656C6174696F6E"
+        },
+        {
+          "name": "CmpEax63",
+          "find": "8B????85C074??83F80674????83????007D",
+          "replace": "C7????0300000083F8067400??83????00EB"
+        },
+        {
+          "name": "LR160LicenseMode",
+          "find": "8987C000000048C787C4000000050000004533FF0FB685480100008887CC000000488B45704889",
+          "replace": "8987C000000048C787C4000000040000004533FF0FB685480100008887CC000000488B45704889"
+        },
+        {
+          "name": "LR161Status402",
+          "find": "FC856800488D0D5D0D25010F57C00F1100488908488D4810C70192010000E968040000660F6F05FDF52501488D55D8488D4DB8C745C8CC802E00F30F7F45B8E8",
+          "replace": "FC856800488D0D5D0D25010F57C00F1100488908488D4810C70100000000E968040000660F6F05FDF52501488D55D8488D4DB8C745C8CC802E00F30F7F45B8E8"
+        },
+        {
+          "name": "LR161Status403",
+          "find": "488D0D????????0F57C00F1100488908488D4810C70193010000E9CD030000",
+          "replace": "488D0D????????0F57C00F1100488908488D4810C70100000000E9CD030000"
+        },
+        {
+          "name": "LR161Status404",
+          "find": "BA846800488D0D1B0C25010F57C00F1100488908488D4810C70194010000E926030000660F6F050BF12501488D55D8488D4DB8C745C8D88D3FD9F30F7F45B866",
+          "replace": "BA846800488D0D1B0C25010F57C00F1100488908488D4810C70100000000E926030000660F6F050BF12501488D55D8488D4DB8C745C8D88D3FD9F30F7F45B866"
+        }
+      ],
+      "textRules": [],
+      "evidence": "GenP-v4.2.2.au3: _LightroomClassic160VerifyOutput (16.0.1.1)",
+      "rebaseAnchors": [],
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "appId": "adobe.lightroom"
+    },
+    {
+      "id": "lightroom_classic.exe|16.1",
+      "fileName": "Lightroom.exe",
+      "pathSuffix": "Adobe Lightroom Classic\\Lightroom.exe",
+      "version": "16.1",
+      "originalSha256": "538C5C2235B173395D06ECC491237050E3EF7656AC071811CAC84CB65053B1B0",
+      "patchedSha256": "D7A33B1F9725AE6EFFEA014824DBF9158B36038A6E19B8CD243CEF835047098E",
+      "rules": [
+        {
+          "name": "Banner",
+          "find": "72656C6174696F6E7368697050726F66696C65",
+          "replace": "78656C6174696F6E7368697050726F66696C65"
+        },
+        {
+          "name": "Banner2",
+          "find": "000000000000000072656C6174696F6E",
+          "replace": "000000000000000078656C6174696F6E"
+        },
+        {
+          "name": "CmpEax63",
+          "find": "8B????85C074??83F80674????83????007D",
+          "replace": "C7????0300000083F8067400??83????00EB"
+        },
+        {
+          "name": "LR160LicenseMode",
+          "find": "8987C000000048C787C4000000050000004533FF0FB685480100008887CC000000488B45704889",
+          "replace": "8987C000000048C787C4000000040000004533FF0FB685480100008887CC000000488B45704889"
+        },
+        {
+          "name": "LR161Status403",
+          "find": "488D0D????????0F57C00F1100488908488D4810C70193010000E9CD030000",
+          "replace": "488D0D????????0F57C00F1100488908488D4810C70100000000E9CD030000"
+        },
+        {
+          "name": "LR161Status402",
+          "find": "C70192010000",
+          "replace": "C70100000000"
+        },
+        {
+          "name": "LR161Status404",
+          "find": "C70194010000",
+          "replace": "C70100000000"
+        }
+      ],
+      "textRules": [],
+      "evidence": "Patchbay local update 2026-12-23: Lightroom Classic 16.1 file version review; Banner/Banner2/CmpEax63/LR160LicenseMode/LR161Status403 patterns match; license status stores 0x192 and 0x194 mapped to zero at relocated immediate sites; exact output hash computed from workspace copy; runtime startup pending.",
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [],
+      "appId": "adobe.lightroom"
+    },
+    {
+      "id": "lightroom_cc.exe|10.0.0.0",
+      "fileName": "lightroom.exe",
+      "pathSuffix": "Adobe Lightroom CC\\lightroom.exe",
+      "version": "10.0.0.0",
+      "originalSha256": "07898BFA7A2D3975EEA756C4C04430530C7568D473D3E1D1BEDBC5B60936AFF3",
+      "patchedSha256": "D79E3949E4EAB7361A7E8A55634B2C1F0151FB495FF2964A9D730A3AC559F872",
+      "rules": [
+        {
+          "name": "Banner",
+          "find": "72656C6174696F6E7368697050726F66696C65",
+          "replace": "78656C6174696F6E7368697050726F66696C65"
+        },
+        {
+          "name": "ProfileExpired8A",
+          "find": "00C740??01000000??????????????488908C740109201",
+          "replace": "00C740??01000000??????????????488908C740100000"
+        }
+      ],
+      "textRules": [],
+      "evidence": "Lightroom 10.0 startup regression: Profile2 matches a data-pointer selection branch at RVA 0x95F232; restoring that branch survives the 25-second startup probe. Remaining two edits reproduce the complete output hash.",
+      "rebaseAnchors": [],
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "appId": "adobe.lightroom"
+    },
+    {
+      "id": "lightroom_cc.exe|10.0.1.0",
+      "fileName": "lightroom.exe",
+      "pathSuffix": "",
+      "version": "10.0.1.0",
+      "originalSha256": "03207146163FD98862AB551E701FA48BA6E75967A6B566470B15D979DADD93DB",
+      "patchedSha256": "B66751B9D13855CAB133C9374F359654E971DFA595AC4EAD55E601DEDF4BAEA5",
+      "rules": [
+        {
+          "name": "Banner",
+          "find": "72656C6174696F6E7368697050726F66696C65",
+          "replace": "78656C6174696F6E7368697050726F66696C65"
+        },
+        {
+          "name": "ProfileExpired8A",
+          "find": "00C740??01000000??????????????488908C740109201",
+          "replace": "00C740??01000000??????????????488908C740100000"
+        }
+      ],
+      "textRules": [],
+      "evidence": "GenP-local-work/update-review-20261208: analysis-manifest.json and instruction-review.json; bounded instruction comparison passed; startup/edit/save/export/reopen runtime validation pending. remaining-fixes-20261208 runtime A/B: mapping 403/404 to AVAILABLE hard-exits the app; keep only 402 mapping.",
+      "experimental": true,
+      "rebaseMachine": 34404,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [
+        {
+          "name": "site-0",
+          "referenceOffset": 2093858,
+          "section": ".text",
+          "characteristics": 1610612768,
+          "find": "83F91F0F874A0500004883C227498BC8E8F9A46F0085F67545B918000000FF153262D800488945A8488BD04885C00F84520500000F57C0488D0D2025EC000F1100C7400801000000C7400C01000000488908C7401092010000E92B050000660F6F057805ED00488D55C8488D4DA8C745B8CC802E00F30F7F45A8E8DF46FDFF488BD0498BCEE8949EFAFF488B55E08BF04883FA0F763148",
+          "replace": "??????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????0000????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????"
+        },
+        {
+          "name": "site-1",
+          "referenceOffset": 16740088,
+          "section": ".rdata",
+          "characteristics": 1073741888,
+          "find": "70726F66696C655374617475730000006C656761637950726F66696C6500000061707050726F66696C6500000000000070726576696F757341736E704964000072656C6174696F6E7368697050726F66696C6500000000006164646974696F6E616C4C656761637950726F66696C65730000000000000000726573706F6E7365547970650000000070726F66696C6553746174",
+          "replace": "????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????78????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????"
+        }
+      ],
+      "appId": "adobe.lightroom"
+    }
+  ]
+}

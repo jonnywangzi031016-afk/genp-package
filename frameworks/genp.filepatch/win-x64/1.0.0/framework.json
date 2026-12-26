@@ -1,0 +1,118 @@
+{
+  "envelope": "patchbay.framework/1",
+  "id": "genp.filepatch",
+  "displayName": "GenP File Patch",
+  "description": "Deterministic on-disk byte and text patching with original backups and full-output verification.",
+  "version": "1.0.0",
+  "publisher": {
+    "id": "genp-core",
+    "name": "GenP Core Team"
+  },
+  "hostApi": ">=1.0.0 <2.0.0",
+  "scope": {
+    "summary": "File patching for Adobe applications: native modules for Photoshop, Bridge, Lightroom, After Effects, Premiere Pro, Media Encoder, Illustrator, InDesign and Acrobat, plus UXP text assets for Photoshop and Creative Cloud.",
+    "apps": [
+      {
+        "id": "adobe.photoshop",
+        "name": "Adobe Photoshop"
+      },
+      {
+        "id": "adobe.bridge",
+        "name": "Adobe Bridge"
+      },
+      {
+        "id": "adobe.lightroom",
+        "name": "Adobe Lightroom (Classic / CC)"
+      },
+      {
+        "id": "adobe.after-effects",
+        "name": "Adobe After Effects"
+      },
+      {
+        "id": "adobe.premiere-pro",
+        "name": "Adobe Premiere Pro"
+      },
+      {
+        "id": "adobe.media-encoder",
+        "name": "Adobe Media Encoder"
+      },
+      {
+        "id": "adobe.illustrator",
+        "name": "Adobe Illustrator"
+      },
+      {
+        "id": "adobe.indesign",
+        "name": "Adobe InDesign"
+      },
+      {
+        "id": "adobe.acrobat",
+        "name": "Adobe Acrobat"
+      },
+      {
+        "id": "adobe.creative-cloud",
+        "name": "Adobe Creative Cloud desktop components (incl. Genuine Validator)"
+      }
+    ],
+    "notes": [
+      "Only builds covered by the hashes and rules declared in a module are handled. Legacy generic fallback and runtime injection are outside this framework."
+    ]
+  },
+  "platform": "win-x64",
+  "supportedTargetPlatforms": [
+    "win-x64",
+    "win-x86"
+  ],
+  "runtime": {
+    "kind": "dotnet",
+    "targetFramework": "net10.0",
+    "assembly": "bin/GenP.Framework.FilePatch.dll",
+    "entryType": "GenP.Framework.FilePatch.FilePatchFramework"
+  },
+  "targetKinds": [
+    "file.pe",
+    "file.text"
+  ],
+  "modulePayloadSchemas": [
+    "genp.filepatch.profile-pack/1"
+  ],
+  "permissions": [
+    "target.read",
+    "target.modify"
+  ],
+  "capabilities": {
+    "discover": true,
+    "rollback": "host",
+    "background": false
+  },
+  "limits": {
+    "maxTargetBytes": 2147483648,
+    "maxPackageBytes": 67108864
+  },
+  "files": [
+    {
+      "path": "bin/GenP.Framework.FilePatch.deps.json",
+      "sha256": "c86eb4fa90852f252995b2e126a47aaaf85b54ac8827fa5fb4c6be5776280f4f",
+      "size": 909
+    },
+    {
+      "path": "bin/GenP.Framework.FilePatch.dll",
+      "sha256": "856b872f22963695900bd8bef69127ccd642d9b2c2991c60371b801047472df6",
+      "size": 91136
+    },
+    {
+      "path": "bin/GenP.Framework.FilePatch.pdb",
+      "sha256": "0127b379bdb077b1b6e4d47649832038355ad2e458b89b82db90036e7768f743",
+      "size": 27764
+    },
+    {
+      "path": "bin/Patchbay.Host.Abstractions.dll",
+      "sha256": "b7d32eec393a269aea9a66e21975ef83088c7034910d2f3ec52611fe6822e907",
+      "size": 82432
+    },
+    {
+      "path": "bin/Patchbay.Host.Abstractions.pdb",
+      "sha256": "ccc344e48e519c0a293ae733f3534bd31df424ca54440b8d1a9d027b51cac9a6",
+      "size": 22652
+    }
+  ]
+}

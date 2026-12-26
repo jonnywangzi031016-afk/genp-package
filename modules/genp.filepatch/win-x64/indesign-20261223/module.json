@@ -1,0 +1,46 @@
+{
+  "envelope": "patchbay.module/1",
+  "id": "indesign-20261223",
+  "section": "indesign",
+  "releaseDate": "2026-12-23",
+  "displayName": "Adobe InDesign Software Module · 2026-12-23",
+  "publisher": {
+    "id": "patchbay-community",
+    "name": "Patchbay Community"
+  },
+  "requires": {
+    "framework": {
+      "id": "genp.filepatch",
+      "api": ">=1.0.0 <2.0.0"
+    },
+    "payloadSchema": "genp.filepatch.profile-pack/1"
+  },
+  "targetKinds": [
+    "file.pe",
+    "file.text"
+  ],
+  "targetPlatform": "win-x64",
+  "apps": [
+    {
+      "id": "adobe.indesign",
+      "name": "Adobe InDesign",
+      "builds": [
+        "22.0.0.104",
+        "21.6.0.57",
+        "22.1.0.19",
+        "22.0.1.10"
+      ]
+    }
+  ],
+  "payload": {
+    "entry": "payload/pack.json"
+  },
+  "files": [
+    {
+      "path": "payload/pack.json",
+      "sha256": "8a3c3e7216e000a4be431dd1d431ee15c2daef568f88e0ca0e2478473c56624c",
+      "size": 25994
+    }
+  ],
+  "createdUtc": "2026-12-26T15:35:32Z"
+}
