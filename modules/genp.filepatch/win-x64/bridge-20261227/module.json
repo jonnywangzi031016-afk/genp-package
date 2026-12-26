@@ -1,0 +1,42 @@
+{
+  "envelope": "patchbay.module/1",
+  "id": "bridge-20261227",
+  "section": "bridge",
+  "releaseDate": "2026-12-27",
+  "displayName": "Adobe Bridge · 2026-12-27",
+  "publisher": {
+    "id": "patchbay-community",
+    "name": "Patchbay Community"
+  },
+  "requires": {
+    "framework": {
+      "id": "genp.filepatch",
+      "api": ">=1.0.0 <2.0.0"
+    },
+    "payloadSchema": "genp.filepatch.profile-pack/1"
+  },
+  "targetKinds": [
+    "file.pe"
+  ],
+  "targetPlatform": "win-x64",
+  "apps": [
+    {
+      "id": "adobe.bridge",
+      "name": "Adobe Bridge",
+      "builds": [
+        "17.0.2.16"
+      ]
+    }
+  ],
+  "payload": {
+    "entry": "payload/pack.json"
+  },
+  "files": [
+    {
+      "path": "payload/pack.json",
+      "sha256": "17f5d39b1ec312084a076bf88264fa8a41a7d659adc145a5f8b590bfa1dfd3d4",
+      "size": 1616
+    }
+  ],
+  "createdUtc": "2026-12-26T16:44:34Z"
+}

@@ -1,0 +1,42 @@
+{
+  "envelope": "patchbay.module/1",
+  "id": "substance-3d-designer-20261227",
+  "section": "substance-3d-designer",
+  "releaseDate": "2026-12-27",
+  "displayName": "Adobe Substance 3D Designer · 2026-12-27",
+  "publisher": {
+    "id": "patchbay-community",
+    "name": "Patchbay Community"
+  },
+  "requires": {
+    "framework": {
+      "id": "genp.filepatch",
+      "api": ">=1.0.0 <2.0.0"
+    },
+    "payloadSchema": "genp.filepatch.profile-pack/1"
+  },
+  "targetKinds": [
+    "file.pe"
+  ],
+  "targetPlatform": "win-x64",
+  "apps": [
+    {
+      "id": "adobe.substance-3d-designer",
+      "name": "Adobe Substance 3D Designer",
+      "builds": [
+        "16.1.2"
+      ]
+    }
+  ],
+  "payload": {
+    "entry": "payload/pack.json"
+  },
+  "files": [
+    {
+      "path": "payload/pack.json",
+      "sha256": "372b6779e9e83ad26d5a9d79f6236c0826145af7cfe800e3f9ea9fd219ff47cf",
+      "size": 3037
+    }
+  ],
+  "createdUtc": "2026-12-26T16:44:34Z"
+}

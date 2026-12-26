@@ -1,0 +1,47 @@
+{
+  "envelope": "patchbay.module/1",
+  "id": "premiere-pro-20261227",
+  "section": "premiere-pro",
+  "releaseDate": "2026-12-27",
+  "displayName": "Adobe Premiere Pro · 2026-12-27",
+  "publisher": {
+    "id": "patchbay-community",
+    "name": "Patchbay Community"
+  },
+  "requires": {
+    "framework": {
+      "id": "genp.filepatch",
+      "api": ">=1.0.0 <2.0.0"
+    },
+    "payloadSchema": "genp.filepatch.profile-pack/1"
+  },
+  "targetKinds": [
+    "file.pe",
+    "file.text"
+  ],
+  "targetPlatform": "win-x64",
+  "apps": [
+    {
+      "id": "adobe.premiere-pro",
+      "name": "Adobe Premiere Pro",
+      "builds": [
+        "27.0.0.88",
+        "26.5.2.5",
+        "27.1.0.68",
+        "27.1.0.72",
+        "27.0.1.7"
+      ]
+    }
+  ],
+  "payload": {
+    "entry": "payload/pack.json"
+  },
+  "files": [
+    {
+      "path": "payload/pack.json",
+      "sha256": "f8b55a243b464de6f46883aa6df07762fb444f1482d6952959b8d6c0b576dff7",
+      "size": 33440
+    }
+  ],
+  "createdUtc": "2026-12-26T16:44:34Z"
+}

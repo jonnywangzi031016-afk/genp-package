@@ -10,7 +10,7 @@
   },
   "hostApi": ">=1.0.0 <2.0.0",
   "scope": {
-    "summary": "File patching for Adobe applications: native modules for Photoshop, Bridge, Lightroom, After Effects, Premiere Pro, Media Encoder, Illustrator, InDesign and Acrobat, plus UXP text assets for Photoshop and Creative Cloud.",
+    "summary": "File patching for verified Adobe applications: software modules for Photoshop, Bridge, Lightroom, After Effects, Premiere Pro, Media Encoder and Substance 3D Designer.",
     "apps": [
       {
         "id": "adobe.photoshop",
@@ -37,20 +37,8 @@
         "name": "Adobe Media Encoder"
       },
       {
-        "id": "adobe.illustrator",
-        "name": "Adobe Illustrator"
-      },
-      {
-        "id": "adobe.indesign",
-        "name": "Adobe InDesign"
-      },
-      {
-        "id": "adobe.acrobat",
-        "name": "Adobe Acrobat"
-      },
-      {
-        "id": "adobe.creative-cloud",
-        "name": "Adobe Creative Cloud desktop components (incl. Genuine Validator)"
+        "id": "adobe.substance-3d-designer",
+        "name": "Adobe Substance 3D Designer"
       }
     ],
     "notes": [

@@ -1,0 +1,68 @@
+{
+  "schema": "genp.filepatch.profile-pack/1",
+  "source": "Adobe Substance 3D Designer software module substance-3d-designer-20261227; split from catalog.json revision 45",
+  "profiles": [
+    {
+      "id": "adobe substance 3d designer.exe|16.1.2",
+      "fileName": "Adobe Substance 3D Designer.exe",
+      "pathSuffix": "Adobe Substance 3D Designer\\Adobe Substance 3D Designer.exe",
+      "version": "16.1.2",
+      "originalSha256": "47FF118CA7B732354697B37BF4B14670AC1B5BD3590E8B0AB37F8245A7E19328",
+      "patchedSha256": "F1AD43CDF5B7B319693EC87B73DB3A8B32D1CC2D5EBD60288B3B5F649702B8EA",
+      "rules": [
+        {
+          "name": "Banner",
+          "find": "72656C6174696F6E7368697050726F66696C65",
+          "replace": "78656C6174696F6E7368697050726F66696C65"
+        },
+        {
+          "name": "Banner2_DS",
+          "find": "000000000000000072656C6174696F6E616C5F65787072657373696F6E000000",
+          "replace": "000000000000000078656C6174696F6E616C5F65787072657373696F6E000000"
+        },
+        {
+          "name": "CmpEax63",
+          "find": "8B????85C074??83F80674????83????007D",
+          "replace": "C7????0300000083F8067400??83????00EB"
+        },
+        {
+          "name": "Profile2",
+          "find": "00007504488D5050",
+          "replace": "00007500488D5050"
+        },
+        {
+          "name": "ProfileExpired7C",
+          "find": "75??B918000000E8????????488945??488BD04885C00F84??050000",
+          "replace": "6690B918000000E8????????488945??488BD04885C0660F1F440000"
+        },
+        {
+          "name": "ProfileExpired8A",
+          "find": "00C740??01000000??????????????488908C740109201",
+          "replace": "00C740??01000000??????????????488908C740100000"
+        },
+        {
+          "name": "ProfileExpired9",
+          "find": "E8????????????75??B918000000E8????????48????????????4885C00F84????0000",
+          "replace": "E8????????????6690B918000000E8????????48????????????4885C0660F1F440000"
+        },
+        {
+          "name": "RunningVulture5_DS",
+          "find": "48C74424480200000048C74424500F0000000FB705????????",
+          "replace": "48C74424480400000048C74424500F0000000FB705????????"
+        },
+        {
+          "name": "ValidateLicense2",
+          "find": "83F8040F95C281C293010000",
+          "replace": "83F8040F95C2BA0000000090"
+        }
+      ],
+      "textRules": [],
+      "evidence": "Patchbay local review 2026-12-27: Substance 3D Designer 16.1.2 build 12187 commit 0x7225042b. Complete reviewed output hash verified from exact original. Rules: Banner, Banner2_DS, CmpEax63, Profile2, ProfileExpired7C, ProfileExpired8A, ProfileExpired9, RunningVulture5_DS, ValidateLicense2. Runtime validation: patched live executable launched, graph editor with 3D/2D views loaded, main UI responsive for over 90 seconds, no Adobe licensing workflow process or error dialog appeared.",
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [],
+      "appId": "adobe.substance-3d-designer"
+    }
+  ]
+}

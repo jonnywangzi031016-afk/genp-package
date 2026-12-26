@@ -1,0 +1,46 @@
+{
+  "envelope": "patchbay.module/1",
+  "id": "after-effects-20261227",
+  "section": "after-effects",
+  "releaseDate": "2026-12-27",
+  "displayName": "Adobe After Effects · 2026-12-27",
+  "publisher": {
+    "id": "patchbay-community",
+    "name": "Patchbay Community"
+  },
+  "requires": {
+    "framework": {
+      "id": "genp.filepatch",
+      "api": ">=1.0.0 <2.0.0"
+    },
+    "payloadSchema": "genp.filepatch.profile-pack/1"
+  },
+  "targetKinds": [
+    "file.pe",
+    "file.text"
+  ],
+  "targetPlatform": "win-x64",
+  "apps": [
+    {
+      "id": "adobe.after-effects",
+      "name": "Adobe After Effects",
+      "builds": [
+        "27.0.0.78",
+        "27.1.0.66",
+        "27.1.0.70",
+        "27.0.1.10"
+      ]
+    }
+  ],
+  "payload": {
+    "entry": "payload/pack.json"
+  },
+  "files": [
+    {
+      "path": "payload/pack.json",
+      "sha256": "098c7f9560c38767cd631d7469a5e5649ce8c92836961052b96077b8f2a78bf1",
+      "size": 29676
+    }
+  ],
+  "createdUtc": "2026-12-26T16:44:34Z"
+}

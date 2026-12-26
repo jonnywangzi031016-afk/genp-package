@@ -1,0 +1,48 @@
+{
+  "schema": "genp.filepatch.profile-pack/1",
+  "source": "Adobe Bridge software module bridge-20261227; split from catalog.json revision 45",
+  "profiles": [
+    {
+      "id": "adobe bridge.exe|17.0.2.16",
+      "fileName": "Adobe Bridge.exe",
+      "pathSuffix": "",
+      "version": "17.0.2.16",
+      "originalSha256": "6EDEB3703A9642D3DD897F4FA52BF0371156F6B5D176241BB0F29C826A062443",
+      "patchedSha256": "1EBB812A79B8230B8F68118E3EEB80C54151BD6680BD16FCB2ABD385C47ED0DB",
+      "rules": [
+        {
+          "name": "Banner",
+          "find": "72656C6174696F6E7368697050726F66696C65",
+          "replace": "78656C6174696F6E7368697050726F66696C65"
+        },
+        {
+          "name": "Banner2",
+          "find": "000000000000000072656C6174696F6E",
+          "replace": "000000000000000078656C6174696F6E"
+        },
+        {
+          "name": "BRCamRaw2",
+          "find": "4084??0F85????????4084??0F84",
+          "replace": "4084??0F85????????40FEC60F85"
+        },
+        {
+          "name": "CmpEax63",
+          "find": "8B????85C074??83F80674????83????007D",
+          "replace": "C7????0300000083F8067400??83????00EB"
+        },
+        {
+          "name": "ValidateLicense2",
+          "find": "83F8040F95C281C293010000",
+          "replace": "83F8040F95C2BA0000000090"
+        }
+      ],
+      "textRules": [],
+      "evidence": "GenP v4.2.4 Bridge 17.0.2.16 exact profile; Camera Raw 19.1 editing verified on the installed build.",
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [],
+      "appId": "adobe.bridge"
+    }
+  ]
+}
