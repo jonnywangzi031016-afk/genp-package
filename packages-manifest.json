@@ -1,7 +1,7 @@
 {
   "product": "genp-package",
-  "version": "0.2.3",
-  "builtUtc": "2026-12-26T17:20:26.271794+00:00",
+  "version": "0.2.4",
+  "builtUtc": "2026-12-26T17:23:48.796940+00:00",
   "kind": "separate-frameworks-and-software-modules",
   "moduleClassification": "software-name",
   "catalogRevision": 46,
@@ -19,8 +19,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 6323,
-      "sha256": "0fbcd0d09e9f5cb3475d3b7fa5a39ea39ff1f054de3a76b9e64aff248a5d74d3"
+      "bytes": 8956,
+      "sha256": "af4fa42329b4a5eb0b873ad9718df21ca694e528eb7557a1f1af0c886f391208"
     },
     {
       "file": "USAGE.md",

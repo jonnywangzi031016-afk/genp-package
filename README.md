@@ -6,6 +6,18 @@
 
 > **Read before use:** [DISCLAIMER.md](DISCLAIMER.md) is the full English legal disclaimer. Use this repository only for educational, research, interoperability testing, or archival purposes on software and devices you own or are authorized to modify. No warranty is provided; you assume all risk.
 
+## Legal Disclaimer
+
+**genp-package is an independent, community-maintained collection of package data for the generic Patchbay host. It is provided strictly for educational, research, interoperability testing, and archival purposes only.**
+
+- **No affiliation or endorsement.** This repository is not affiliated with, endorsed by, sponsored by, or connected to Adobe Inc., any Adobe product or service, the original GenP project, the Patchbay host project, or any other vendor, publisher, or community. All product names and trademarks belong to their respective owners.
+- **No encouragement of unlawful use.** We do not encourage or support software piracy, copyright infringement, unauthorized access, or any unlawful use. Do not use this repository unless you own the affected software and devices or have clear permission to modify them, and unless your intended use is lawful in your jurisdiction. Modifying proprietary software may violate license agreements, terms of service, or local law.
+- **No warranty.** This repository and every file in it are provided **"AS IS"** and **"AS AVAILABLE"**, without express or implied warranties of any kind, including merchantability, fitness for a particular purpose, title, non-infringement, accuracy, completeness, compatibility, or uninterrupted operation. No rule is guaranteed to work, remain available, or produce any particular result.
+- **Your responsibility and risk.** You are solely responsible for reviewing packages, verifying hashes, determining whether your use is permitted, and backing up important files. File patching can corrupt software, cause crashes, break updates, or prevent applications from starting. Some modules are inherited, partial, or exact-version-only; Creative Cloud in particular is **not fully covered** and must not be described as fully patched.
+- **Limitation of liability.** To the fullest extent permitted by law, the authors, maintainers, and contributors are not liable for any direct, indirect, incidental, special, consequential, or exemplary damages, or for loss of data, profits, access, goodwill, or business, software or hardware damage, legal claims, or other harm arising from this repository or its use, even if advised of the possibility of such damage.
+
+The complete legal notice, including third-party material and licensing scope, is in **[DISCLAIMER.md](DISCLAIMER.md)**. **By downloading, installing, importing, or using any part of this repository, you acknowledge that you have read and accepted this disclaimer and assume full responsibility for your actions and their consequences. If you do not agree, do not use it.**
+
 ## Documentation
 
 - **[USAGE.md](USAGE.md)** — complete English installation, verification, multi-select import, CLI, rollback, coverage, and troubleshooting guide.
@@ -15,7 +27,7 @@
 
 ## Latest package set
 
-- Package release/manifest version: **0.2.3**
+- Package release/manifest version: **0.2.4**
 - Catalog revision: **46**
 - Software modules: **8**
 - Profiles: **48**
