@@ -1,6 +1,6 @@
 {
   "schema": "genp.filepatch.profile-pack/1",
-  "source": "Adobe After Effects software module after-effects-20261227; split from catalog.json revision 45",
+  "source": "Adobe After Effects software module after-effects-20261227; split from catalog.json revision 46",
   "profiles": [
     {
       "id": "afterfxlib.dll|27.0.0.78",

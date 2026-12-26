@@ -10,7 +10,7 @@
   },
   "hostApi": ">=1.0.0 <2.0.0",
   "scope": {
-    "summary": "File patching for verified Adobe applications: software modules for Photoshop, Bridge, Lightroom, After Effects, Premiere Pro, Media Encoder and Substance 3D Designer.",
+    "summary": "File patching for Adobe applications validated on this machine: software modules for Photoshop, Bridge, Lightroom, After Effects, Premiere Pro, Media Encoder, Substance 3D Designer and the required Creative Cloud shared components (partial coverage; see module notes).",
     "apps": [
       {
         "id": "adobe.photoshop",
@@ -35,6 +35,10 @@
       {
         "id": "adobe.media-encoder",
         "name": "Adobe Media Encoder"
+      },
+      {
+        "id": "adobe.creative-cloud",
+        "name": "Adobe Creative Cloud shared components (required runtime dependency)"
       },
       {
         "id": "adobe.substance-3d-designer",

@@ -1,0 +1,47 @@
+{
+  "envelope": "patchbay.module/1",
+  "id": "creative-cloud-20261227",
+  "section": "creative-cloud",
+  "releaseDate": "2026-12-27",
+  "displayName": "Adobe Creative Cloud desktop components (incl. Genuine Validator) · 2026-12-27",
+  "publisher": {
+    "id": "patchbay-community",
+    "name": "Patchbay Community"
+  },
+  "requires": {
+    "framework": {
+      "id": "genp.filepatch",
+      "api": ">=1.0.0 <2.0.0"
+    },
+    "payloadSchema": "genp.filepatch.profile-pack/1"
+  },
+  "targetKinds": [
+    "file.pe",
+    "file.text"
+  ],
+  "targetPlatform": "win-x64",
+  "apps": [
+    {
+      "id": "adobe.creative-cloud",
+      "name": "Adobe Creative Cloud desktop components (incl. Genuine Validator)",
+      "builds": [
+        "6.11.0.479",
+        "6.11.0.478",
+        "6.11.0.483",
+        "8.3.0.49",
+        "6.11.1.6"
+      ]
+    }
+  ],
+  "payload": {
+    "entry": "payload/pack.json"
+  },
+  "files": [
+    {
+      "path": "payload/pack.json",
+      "sha256": "d66c95c0c5f3fd58dcbf38aeb6f0a95f75b6ba5ce84b2b735667c2f01a7897e8",
+      "size": 25502
+    }
+  ],
+  "createdUtc": "2026-12-26T16:50:13Z"
+}
