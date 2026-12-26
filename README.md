@@ -1,72 +1,96 @@
-# Adobe-package
+# genp-package
 
-Private offline package collection for Patchbay. It contains one **framework** and eight **software modules**. Software modules are classified and named by software name plus date.
+**Independent, open-source package data for the generic [Patchbay](https://github.com/jonnywangzi031016-afk/Patchbay) host.**
 
-## Framework package
+`genp-package` is its own repository. It is **not merged into Patchbay** and does not contain the Patchbay application. Patchbay is the generic host; this repository supplies a separate framework package and dated software modules that a user may choose to import.
 
-- `frameworks\genp.filepatch-1.0.0-win-x64.pbfw`
-  - Framework: GenP FilePatch (`genp.filepatch`), version `1.0.0`, platform `win-x64`
-  - ZIP container with `framework.json` and `bin\` at archive root
-  - Scope contains the eight applications/components listed below; it does not contain any software modules.
+> **Read before use:** [DISCLAIMER.md](DISCLAIMER.md) is the full English legal disclaimer. Use this repository only for educational, research, interoperability testing, or archival purposes on software and devices you own or are authorized to modify. No warranty is provided; you assume all risk.
 
-## Software modules
+## Documentation
 
-Each file is a standard `.pbmd` ZIP container with `module.json` and `payload\pack.json` at its root. The file name is the software name plus date, for example `photoshop-20261227.pbmd`; there is no framework prefix or platform suffix.
+- **[USAGE.md](USAGE.md)** — complete English installation, verification, multi-select import, CLI, rollback, coverage, and troubleshooting guide.
+- **[DISCLAIMER.md](DISCLAIMER.md)** — independent-project statement, no-warranty terms, user responsibilities, known limitations, and liability disclaimer.
+- **[LICENSE](LICENSE)** — MIT License for the original repository packaging, documentation, metadata, and rule expressions.
+- **[packages-manifest.json](packages-manifest.json)** — byte sizes and SHA-256 hashes for all shipped files except the manifest itself.
 
-| Module package | Software | Profiles | Verification status on this machine |
+## Latest package set
+
+- Package release/manifest version: **0.2.3**
+- Catalog revision: **46**
+- Software modules: **8**
+- Profiles: **48**
+- Target host platform: **win-x64**
+- Framework: `genp.filepatch` version `1.0.0` (`genp.filepatch-1.0.0-win-x64.pbfw`)
+
+## Repository layout
+
+```text
+LICENSE
+DISCLAIMER.md
+USAGE.md
+README.md
+packages-manifest.json
+frameworks/
+  genp.filepatch-1.0.0-win-x64.pbfw
+  genp.filepatch/win-x64/1.0.0/          # unpacked framework container
+modules/
+  after-effects-20261227.pbmd
+  bridge-20261227.pbmd
+  creative-cloud-20261227.pbmd
+  lightroom-20261227.pbmd
+  media-encoder-20261227.pbmd
+  photoshop-20261227.pbmd
+  premiere-pro-20261227.pbmd
+  substance-3d-designer-20261227.pbmd
+  genp.filepatch/win-x64/                # unpacked module packages
+```
+
+Module archive names intentionally contain only `<software>-<YYYYMMDD>.pbmd`.
+
+## Included software modules
+
+| Module package | Software | Profiles | Verification and coverage |
 |---|---|---:|---|
-| `modules\after-effects-20261227.pbmd` | Adobe After Effects | 5 | Installed build 27.0.1.10 matches the reviewed patched output; inherited reviewed profile, exact plan verified |
-| `modules\bridge-20261227.pbmd` | Adobe Bridge | 1 | Installed build 17.0.2.16 matches the reviewed patched output; inherited reviewed profile |
-| `modules\creative-cloud-20261227.pbmd` | Adobe Creative Cloud shared components | 8 | Required shared runtime dependency; restored after pruning. Partial coverage only — see below |
-| `modules\lightroom-20261227.pbmd` | Adobe Lightroom (Classic / CC) | 6 | Lightroom Classic 16.1 exact profile added and verified on a workspace copy; installed target matches patched output |
-| `modules\media-encoder-20261227.pbmd` | Adobe Media Encoder | 4 | Installed build 27.0.1.6 enabled for default scanning; exact plan verified; installed target matches patched output |
-| `modules\photoshop-20261227.pbmd` | Adobe Photoshop | 15 | Installed build 28.1.0.12 and UXP targets match reviewed patched outputs; inherited reviewed profiles |
-| `modules\premiere-pro-20261227.pbmd` | Adobe Premiere Pro | 8 | Installed build 27.0.1.7 enabled for default scanning; exact plan verified; installed target matches patched output |
-| `modules\substance-3d-designer-20261227.pbmd` | Adobe Substance 3D Designer | 1 | New exact profile for installed 16.1.2 build 12187; complete output hash verified; rebuilt executable ran with graph editor and 3D/2D views responsive without licensing popup |
+| `after-effects-20261227.pbmd` | Adobe After Effects | 5 | Inherited reviewed profile; installed build 27.0.1.10 matched reviewed patched output and exact plan was verified. |
+| `bridge-20261227.pbmd` | Adobe Bridge | 1 | Inherited reviewed profile; installed build 17.0.2.16 matched reviewed patched output. |
+| `creative-cloud-20261227.pbmd` | Adobe Creative Cloud shared components | 8 | Required shared dependency; **partial coverage only**. Installed `HDpim.dll 6.11.1.6` has no exact profile. |
+| `lightroom-20261227.pbmd` | Adobe Lightroom Classic / CC | 6 | Lightroom Classic 16.1 exact profile added and verified on a workspace copy; installed target matched patched output. |
+| `media-encoder-20261227.pbmd` | Adobe Media Encoder | 4 | Inherited reviewed profile; installed build 27.0.1.6 matched reviewed patched output. |
+| `photoshop-20261227.pbmd` | Adobe Photoshop | 15 | Inherited reviewed profiles; installed build 28.1.0.12 and UXP targets matched reviewed patched outputs. |
+| `premiere-pro-20261227.pbmd` | Adobe Premiere Pro | 8 | Inherited reviewed profiles; installed build 27.0.1.7 matched reviewed patched output. |
+| `substance-3d-designer-20261227.pbmd` | Adobe Substance 3D Designer | 1 | New exact profile for build 16.1.2. Output hash verified and local runtime test opened graph editor and 3D/2D views without licensing popup. |
 
-- Catalog revision 46: **48 profiles total across 8 software modules**.
-- Unpacked equivalents are under `modules\genp.filepatch\win-x64\<software>-20261227\` for inspection or legacy manifest import.
-- `packages-manifest.json` records every file's relative path, byte size and SHA-256.
+These are the modules checked against software installed on the maintainer's machine. Unverified Acrobat, Illustrator, and InDesign modules were removed rather than presented as working. Creative Cloud is retained because shared Adobe components depend on it, but it is **not** claimed to be fully patched or fully covered.
 
-## Creative Cloud coverage — important
+## Quick start
 
-Creative Cloud is retained because it is a shared dependency required by other Adobe applications. Removing it from the package made the local installation incomplete, so it has been restored from the reviewed catalog backup.
+1. Download/clone this repository separately from Patchbay. For normal use, install Patchbay **v0.2.0 or newer** from its own repository.
+2. Optionally verify files using the PowerShell snippet in [USAGE.md](USAGE.md#4-verify-the-download-recommended).
+3. In Patchbay open **Manage... → Frameworks → Add Framework...** and select `frameworks/genp.filepatch-1.0.0-win-x64.pbfw`.
+4. Open **Manage... → Software Modules → Add Software Modules...** and multi-select the `.pbmd` files you need. Keep Patchbay's unsigned-development-packages option enabled because these packages are unsigned.
+5. Review admitted modules and application selections, then scan only software you are authorized to modify. Review every plan and keep backups/receipts until you confirm normal application behavior.
 
-The restored `creative-cloud-20261227` module contains 8 profiles:
+See **[USAGE.md](USAGE.md)** for full desktop/CLI instructions, integrity checking, rollback, coverage notes, and troubleshooting.
 
-- `AppsPanelBL 6.11.0.479` — 11 byte rules
-- `HDpim 6.11.0.478` — 8 byte rules (not a claim of support for the installed `6.11.1.6` binary)
-- `ContainerBL 6.11.0.483` — 2 byte rules
-- `ContainerBL 6.11.1.6` — 2 byte rules
-- `adobe_genuine_validator.exe|8.3.0.49` — 1 byte rule
-- `CCX Start 10.16.4 Home` — 1 text rule
-- `CCX Start 10.16.5 Home` — 1 text rule
-- `CCX Start 11.0.1 Home` — 1 text rule
+## Verify the complete file set
 
-Installed Creative Cloud targets that match these reviewed profiles are verified as patched. **Coverage is not complete:** installed `HDpim.dll 6.11.1.6` is only an adaptive-candidate with the older `6.11.0.478` profile and has no exact reviewed profile in this module. Do not describe Creative Cloud as fully cracked or fully covered.
+```powershell
+$manifest = Get-Content .\packages-manifest.json -Raw -Encoding UTF8 | ConvertFrom-Json
+foreach ($entry in $manifest.files) {
+    $actual = (Get-FileHash -Algorithm SHA256 -LiteralPath $entry.file).Hash.ToLowerInvariant()
+    if ($actual -ne $entry.sha256) { throw "Hash mismatch: $($entry.file)" }
+}
+Write-Host "All listed files verified."
+```
 
-## Removed to avoid misleading results
+## Updates and recovery
 
-The following inherited modules were removed from both `Adobe-package` and the source catalog because they were not verified against software installed and working on this machine:
+- Import newer dated modules for the same software; remove old dated modules when they are no longer needed.
+- Removing a Patchbay module does not undo files already changed by a prior run. Use the corresponding Patchbay receipt/rollback or managed backup.
+- Exact original and patched hashes apply only to the recorded builds. A vendor update or an already-modified file requires a matching reviewed profile; never assume forward compatibility.
 
-- `acrobat` (6 profiles)
-- `illustrator` (5 profiles)
-- `indesign` (6 profiles)
+## License and independence
 
-They remain archived under `dev/` and `archive/` only as history.
+Original repository packaging, documentation, metadata, and rule expressions are licensed under the **MIT License** — see [LICENSE](LICENSE). Third-party software, trademarks, and material remain the property of their respective owners; the MIT License does not grant rights to them.
 
-## Substance 3D Designer notes
-
-- Original executable: SHA-256 `47FF118CA7B732354697B37BF4B14670AC1B5BD3590E8B0AB37F8245A7E19328`
-- Patched executable: SHA-256 `F1AD43CDF5B7B319693EC87B73DB3A8B32D1CC2D5EBD60288B3B5F649702B8EA`
-- Profile: `adobe substance 3d designer.exe|16.1.2` — 9 exact byte rules, 15 edits
-- Rules: `Banner`, `Banner2_DS`, `CmpEax63`, `Profile2`, `ProfileExpired7C`, `ProfileExpired8A`, `ProfileExpired9`, `RunningVulture5_DS`, `ValidateLicense2`
-
-## Import
-
-1. Start Patchbay and open **Manage...**.
-2. **Frameworks** tab → **Add Framework...** → select `frameworks\genp.filepatch-1.0.0-win-x64.pbfw`.
-3. **Software Modules** tab → choose the installed framework → **Add Software Module...** → select the desired `modules\*.pbmd` files (for example `modules\photoshop-20261227.pbmd` and `modules\creative-cloud-20261227.pbmd`).
-4. Keep **Allow unsigned dev packages** checked for these local unsigned packages and click **Refresh**.
-
-Remove older module IDs before importing this refreshed set. This package is private and is not part of the public GitHub repository or public release.
+This project is independent and is not affiliated with or endorsed by Adobe Inc., the original GenP project, Patchbay, or any vendor or community. See [DISCLAIMER.md](DISCLAIMER.md) for the complete English legal notice.

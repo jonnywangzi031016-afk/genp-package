@@ -1,16 +1,31 @@
 {
-  "product": "Adobe-package",
-  "version": "0.2.2",
-  "builtUtc": "2026-12-26T16:51:28.578487+00:00",
+  "product": "genp-package",
+  "version": "0.2.3",
+  "builtUtc": "2026-12-26T17:20:26.271794+00:00",
   "kind": "separate-frameworks-and-software-modules",
   "moduleClassification": "software-name",
   "catalogRevision": 46,
   "profileCount": 48,
   "files": [
     {
+      "file": "DISCLAIMER.md",
+      "bytes": 6466,
+      "sha256": "d8504e9618047aec61b1743bea8f7e99dc5137f73ca968bf7d0ca92d59f2fa2d"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1082,
+      "sha256": "e46328146cef38832827a2b96d2d0c7146cc3acc813da951b4f92515fef37f0a"
+    },
+    {
       "file": "README.md",
-      "bytes": 5260,
-      "sha256": "44998fafe9e96257ff404ed98366029af28043571642d2a90f6a0557df5bd0d1"
+      "bytes": 6323,
+      "sha256": "0fbcd0d09e9f5cb3475d3b7fa5a39ea39ff1f054de3a76b9e64aff248a5d74d3"
+    },
+    {
+      "file": "USAGE.md",
+      "bytes": 13186,
+      "sha256": "e792c26b351320b4b955df7d4005111213814b46d18f6573441a20c494c484ef"
     },
     {
       "file": "frameworks/genp.filepatch-1.0.0-win-x64.pbfw",
