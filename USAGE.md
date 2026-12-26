@@ -5,7 +5,7 @@
 ## 1. Prerequisites
 
 - Windows x64.
-- A compatible installation of the separate open-source Patchbay host. **Patchbay v0.2.0 or newer is recommended** because it supports short module names and multi-select module import:
+- A compatible installation of the separate open-source Patchbay host. **Patchbay v0.2.0 or newer is recommended** because it supports short module names and multi-select module import. Re-import framework `genp.filepatch` **1.1.0** from this package for automatic Creative Cloud shared-path discovery:
   <https://github.com/jonnywangzi031016-afk/Patchbay/releases/latest>
 - Enough free disk space for backups. Patchbay creates managed backups for modified files.
 - Target software versions matching the profiles listed below. Review the disclaimer and back up important files before importing or applying anything.
@@ -33,8 +33,8 @@ genp-package/
   README.md
   packages-manifest.json
   frameworks/
-    genp.filepatch-1.0.0-win-x64.pbfw
-    genp.filepatch/win-x64/1.0.0/...   # unpacked framework files
+    genp.filepatch-1.1.0-win-x64.pbfw
+    genp.filepatch/win-x64/1.1.0/...   # unpacked framework files
   modules/
     after-effects-20261227.pbmd
     bridge-20261227.pbmd
@@ -75,7 +75,7 @@ This detects accidental corruption or modification after packaging. It does not 
 ## 5. Import with the Patchbay Desktop UI
 
 1. Start Patchbay. Open **Manage...**.
-2. On the **Frameworks** tab, click **Add Framework...**, navigate to this repository's `frameworks` folder, and select `genp.filepatch-1.0.0-win-x64.pbfw`. Confirm the installed framework is listed as valid/admitted with runtime and platform `win-x64`.
+2. On the **Frameworks** tab, click **Add Framework...**, navigate to this repository's `frameworks` folder, and select `genp.filepatch-1.1.0-win-x64.pbfw`. If an older `genp.filepatch` framework is installed, remove it first. Confirm `1.1.0` is listed as valid/admitted with runtime and platform `win-x64`.
 3. Switch to the **Software Modules** tab and choose the `genp.filepatch` framework in the **Framework:** dropdown.
 4. Click **Add Software Modules...** (Chinese UI: **添加软件模块（可多选）...**). In the file dialog select one, several, or all `.pbmd` files under `modules` using Ctrl/Shift-click or Ctrl+A. Example: select `photoshop-20261227.pbmd` and `creative-cloud-20261227.pbmd` together for a single batch import.
 5. Patchbay validates and installs each selected package independently. Successfully installed modules appear as **admitted / 已准入**. If a selected file is invalid, the remaining valid packages are still installed and a summary lists the failed file and reason.
@@ -83,6 +83,16 @@ This detects accidental corruption or modification after packaging. It does not 
 7. Close Manage and use **Refresh** if needed. The main Patchbay window shows scan results; the installed module inventory and supported versions are shown inside **Manage... → Software Modules**.
 
 Import only the modules you need. For installations where multiple Adobe applications rely on shared Creative Cloud services, the `creative-cloud` module is normally imported too, but review its coverage limitation below.
+
+### Automatic Creative Cloud shared-component scanning
+
+Creative Cloud shared files are normally not under the same folder as the other Adobe applications. With framework `genp.filepatch` **1.1.0**, scanning the `creative-cloud-20261227` module automatically adds the standard machine-wide Adobe shared roots derived from Windows environment variables:
+
+- `%CommonProgramFiles%\Adobe` and `%CommonProgramW6432%\Adobe` — typically `C:\Program Files\Common Files\Adobe` (for example CCX Start extensions under `UXP\extensions`).
+- `%CommonProgramFiles(x86)%\Adobe` — typically `C:\Program Files (x86)\Common Files\Adobe` (for example AppsPanelBL, ContainerBL, HDpim and Genuine Validator under `Adobe Desktop Common`).
+- `%ProgramFiles%\Common Files\Adobe` and `%ProgramFiles(x86)%\Common Files\Adobe` as equivalent fallbacks on different host bitness.
+
+These roots are added only when the module being discovered contains `adobe.creative-cloud` profiles. They are deduplicated with user-selected roots, missing directories are ignored, and the user's selected application folders are still scanned as before. Therefore entering only a folder such as `D:\Software\Adobe` is sufficient: the next scan also checks the shared C: locations and shows Creative Cloud targets alongside the other applications. You do not need to type `C:\Program Files...` paths into **Folder path**.
 
 ## 6. Import with the Patchbay CLI
 
@@ -92,7 +102,7 @@ The CLI is installed separately by Patchbay. In the examples below, `$patchbay` 
 $patchbay = 'C:\path\to\patchbay\cli\patchbay.exe'
 
 # 1. Install the framework.
-& $patchbay framework install .\frameworks\genp.filepatch-1.0.0-win-x64.pbfw --allow-unsigned-dev
+& $patchbay framework install .\frameworks\genp.filepatch-1.1.0-win-x64.pbfw --allow-unsigned-dev
 
 # 2. Install modules one by one. Adjust the list to only what you trust and need.
 $modules = @(
@@ -150,6 +160,7 @@ However, **Creative Cloud is not fully cracked or fully covered**:
 
 - Reviewed installed targets that match the included profiles are recognized as patched.
 - Installed `HDpim.dll 6.11.1.6` has **no exact profile** in this release. The older `HDpim 6.11.0.478` profile is treated only as an adaptive candidate and must not be presented as verified support for 6.11.1.6.
+- Framework `1.1.0` finds these shared targets automatically through Creative Cloud auto-discovery. The automatic roots do not add new profiles and do not change the coverage limitation above.
 
 ## 10. Updating, Removing, and Recovering
 

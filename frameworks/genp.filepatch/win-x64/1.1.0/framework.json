@@ -2,8 +2,8 @@
   "envelope": "patchbay.framework/1",
   "id": "genp.filepatch",
   "displayName": "GenP File Patch",
-  "description": "Deterministic on-disk byte and text patching with original backups and full-output verification.",
-  "version": "1.0.0",
+  "description": "Deterministic on-disk byte and text patching with original backups and full-output verification. Creative Cloud module discovery automatically includes Windows shared Adobe component roots.",
+  "version": "1.1.0",
   "publisher": {
     "id": "genp-core",
     "name": "GenP Core Team"
@@ -46,7 +46,8 @@
       }
     ],
     "notes": [
-      "Only builds covered by the hashes and rules declared in a module are handled. Legacy generic fallback and runtime injection are outside this framework."
+      "Only builds covered by the hashes and rules declared in a module are handled. Legacy generic fallback and runtime injection are outside this framework.",
+      "When a module contains Creative Cloud profiles, discovery always adds the standard machine-wide Common Files Adobe locations for both 64-bit and 32-bit shared components, independent of the user-selected application folders."
     ]
   },
   "platform": "win-x64",
@@ -83,28 +84,28 @@
   "files": [
     {
       "path": "bin/GenP.Framework.FilePatch.deps.json",
-      "sha256": "c86eb4fa90852f252995b2e126a47aaaf85b54ac8827fa5fb4c6be5776280f4f",
+      "sha256": "0866de5039e829c353a34d71ecb2d6c66192639e9e46d379a72ffd4c6e67b253",
       "size": 909
     },
     {
       "path": "bin/GenP.Framework.FilePatch.dll",
-      "sha256": "856b872f22963695900bd8bef69127ccd642d9b2c2991c60371b801047472df6",
-      "size": 91136
+      "sha256": "721cdf0f6e6e47bff1f4b806c5efa748005fa4aeabce319173d5fbcce9b2d5c9",
+      "size": 93184
     },
     {
       "path": "bin/GenP.Framework.FilePatch.pdb",
-      "sha256": "0127b379bdb077b1b6e4d47649832038355ad2e458b89b82db90036e7768f743",
-      "size": 27764
+      "sha256": "62778b354a4b2b96acec2508188c17ec82c1cb33dea21cc57a58edd2377e08f0",
+      "size": 28356
     },
     {
       "path": "bin/Patchbay.Host.Abstractions.dll",
-      "sha256": "b7d32eec393a269aea9a66e21975ef83088c7034910d2f3ec52611fe6822e907",
+      "sha256": "ac80de36e1e2482d64a52acabd5d72125cb6e5bec775e9b677f144d104141ab2",
       "size": 82432
     },
     {
       "path": "bin/Patchbay.Host.Abstractions.pdb",
-      "sha256": "ccc344e48e519c0a293ae733f3534bd31df424ca54440b8d1a9d027b51cac9a6",
-      "size": 22652
+      "sha256": "213c6538765a8d031f0d7287e5daa6b78fd3983356661f155a82980ae069d360",
+      "size": 22668
     }
   ]
 }

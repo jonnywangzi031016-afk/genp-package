@@ -6,31 +6,31 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "GenP.Framework.FilePatch/0.1.0": {
+      "GenP.Framework.FilePatch/0.2.0": {
         "dependencies": {
-          "Patchbay.Host.Abstractions": "0.1.0"
+          "Patchbay.Host.Abstractions": "0.2.0"
         },
         "runtime": {
           "GenP.Framework.FilePatch.dll": {}
         }
       },
-      "Patchbay.Host.Abstractions/0.1.0": {
+      "Patchbay.Host.Abstractions/0.2.0": {
         "runtime": {
           "Patchbay.Host.Abstractions.dll": {
-            "assemblyVersion": "0.1.0.0",
-            "fileVersion": "0.1.0.0"
+            "assemblyVersion": "0.2.0.0",
+            "fileVersion": "0.2.0.0"
           }
         }
       }
     }
   },
   "libraries": {
-    "GenP.Framework.FilePatch/0.1.0": {
+    "GenP.Framework.FilePatch/0.2.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Patchbay.Host.Abstractions/0.1.0": {
+    "Patchbay.Host.Abstractions/0.2.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

@@ -27,12 +27,13 @@ The complete legal notice, including third-party material and licensing scope, i
 
 ## Latest package set
 
-- Package release/manifest version: **0.2.4**
+- Package release/manifest version: **0.2.5**
 - Catalog revision: **46**
 - Software modules: **8**
 - Profiles: **48**
 - Target host platform: **win-x64**
-- Framework: `genp.filepatch` version `1.0.0` (`genp.filepatch-1.0.0-win-x64.pbfw`)
+- Framework: `genp.filepatch` version `1.1.0` (`genp.filepatch-1.1.0-win-x64.pbfw`)
+- Creative Cloud auto-discovery: when the Creative Cloud module is scanned, framework `1.1.0` automatically includes the machine-wide shared Adobe directories on both 64-bit and 32-bit Program Files paths. Users do not need to add C:\ shared-component paths to the scan box.
 
 ## Repository layout
 
@@ -43,8 +44,8 @@ USAGE.md
 README.md
 packages-manifest.json
 frameworks/
-  genp.filepatch-1.0.0-win-x64.pbfw
-  genp.filepatch/win-x64/1.0.0/          # unpacked framework container
+  genp.filepatch-1.1.0-win-x64.pbfw
+  genp.filepatch/win-x64/1.1.0/          # unpacked framework container
 modules/
   after-effects-20261227.pbmd
   bridge-20261227.pbmd
@@ -78,9 +79,11 @@ These are the modules checked against software installed on the maintainer's mac
 
 1. Download/clone this repository separately from Patchbay. For normal use, install Patchbay **v0.2.0 or newer** from its own repository.
 2. Optionally verify files using the PowerShell snippet in [USAGE.md](USAGE.md#4-verify-the-download-recommended).
-3. In Patchbay open **Manage... → Frameworks → Add Framework...** and select `frameworks/genp.filepatch-1.0.0-win-x64.pbfw`.
+3. In Patchbay open **Manage... → Frameworks → Add Framework...** and select `frameworks/genp.filepatch-1.1.0-win-x64.pbfw`.
 4. Open **Manage... → Software Modules → Add Software Modules...** and multi-select the `.pbmd` files you need. Keep Patchbay's unsigned-development-packages option enabled because these packages are unsigned.
 5. Review admitted modules and application selections, then scan only software you are authorized to modify. Review every plan and keep backups/receipts until you confirm normal application behavior.
+
+Creative Cloud shared components commonly live under `C:\Program Files\Common Files\Adobe` and `C:\Program Files (x86)\Common Files\Adobe`, even when the other Adobe applications are installed on another drive. Framework **1.1.0** adds those standard locations automatically for the Creative Cloud module, so a scan rooted only at an application folder such as `D:\Software\Adobe` still reports Creative Cloud targets.
 
 See **[USAGE.md](USAGE.md)** for full desktop/CLI instructions, integrity checking, rollback, coverage notes, and troubleshooting.
 

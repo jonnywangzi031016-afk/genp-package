@@ -1,7 +1,7 @@
 {
   "product": "genp-package",
-  "version": "0.2.4",
-  "builtUtc": "2026-12-26T17:23:48.796940+00:00",
+  "version": "0.2.5",
+  "builtUtc": "2026-12-26T17:43:33.214479+00:00",
   "kind": "separate-frameworks-and-software-modules",
   "moduleClassification": "software-name",
   "catalogRevision": 46,
@@ -19,48 +19,48 @@
     },
     {
       "file": "README.md",
-      "bytes": 8956,
-      "sha256": "af4fa42329b4a5eb0b873ad9718df21ca694e528eb7557a1f1af0c886f391208"
+      "bytes": 9651,
+      "sha256": "c29a7f67558c8c955b882953902df8993c823864c285c6d1ec0b1a8a5c5eae1d"
     },
     {
       "file": "USAGE.md",
-      "bytes": 13186,
-      "sha256": "e792c26b351320b4b955df7d4005111213814b46d18f6573441a20c494c484ef"
+      "bytes": 14930,
+      "sha256": "9eee374f58a62641f2fd80d1a2a9326a1cd74b2c29efcb65de345adcef050dd6"
     },
     {
-      "file": "frameworks/genp.filepatch-1.0.0-win-x64.pbfw",
-      "bytes": 95738,
-      "sha256": "cf7b807f72ca98411a887c37f857b1c70f4fdbad667384145479f31d7b07d6d4"
+      "file": "frameworks/genp.filepatch-1.1.0-win-x64.pbfw",
+      "bytes": 97104,
+      "sha256": "dc88af0e3220f8d4af2ce6f8bc4965913f8039cd44bad901bf464bea79a913a5"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.0.0/bin/GenP.Framework.FilePatch.deps.json",
+      "file": "frameworks/genp.filepatch/win-x64/1.1.0/bin/GenP.Framework.FilePatch.deps.json",
       "bytes": 909,
-      "sha256": "c86eb4fa90852f252995b2e126a47aaaf85b54ac8827fa5fb4c6be5776280f4f"
+      "sha256": "0866de5039e829c353a34d71ecb2d6c66192639e9e46d379a72ffd4c6e67b253"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.0.0/bin/GenP.Framework.FilePatch.dll",
-      "bytes": 91136,
-      "sha256": "856b872f22963695900bd8bef69127ccd642d9b2c2991c60371b801047472df6"
+      "file": "frameworks/genp.filepatch/win-x64/1.1.0/bin/GenP.Framework.FilePatch.dll",
+      "bytes": 93184,
+      "sha256": "721cdf0f6e6e47bff1f4b806c5efa748005fa4aeabce319173d5fbcce9b2d5c9"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.0.0/bin/GenP.Framework.FilePatch.pdb",
-      "bytes": 27764,
-      "sha256": "0127b379bdb077b1b6e4d47649832038355ad2e458b89b82db90036e7768f743"
+      "file": "frameworks/genp.filepatch/win-x64/1.1.0/bin/GenP.Framework.FilePatch.pdb",
+      "bytes": 28356,
+      "sha256": "62778b354a4b2b96acec2508188c17ec82c1cb33dea21cc57a58edd2377e08f0"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.0.0/bin/Patchbay.Host.Abstractions.dll",
+      "file": "frameworks/genp.filepatch/win-x64/1.1.0/bin/Patchbay.Host.Abstractions.dll",
       "bytes": 82432,
-      "sha256": "b7d32eec393a269aea9a66e21975ef83088c7034910d2f3ec52611fe6822e907"
+      "sha256": "ac80de36e1e2482d64a52acabd5d72125cb6e5bec775e9b677f144d104141ab2"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.0.0/bin/Patchbay.Host.Abstractions.pdb",
-      "bytes": 22652,
-      "sha256": "ccc344e48e519c0a293ae733f3534bd31df424ca54440b8d1a9d027b51cac9a6"
+      "file": "frameworks/genp.filepatch/win-x64/1.1.0/bin/Patchbay.Host.Abstractions.pdb",
+      "bytes": 22668,
+      "sha256": "213c6538765a8d031f0d7287e5daa6b78fd3983356661f155a82980ae069d360"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.0.0/framework.json",
-      "bytes": 3257,
-      "sha256": "0870bf673dbee0bbc3af1d9568246e54de565b4c9cee46cc96f583d0900f0136"
+      "file": "frameworks/genp.filepatch/win-x64/1.1.0/framework.json",
+      "bytes": 3585,
+      "sha256": "5e399d1f2b5373584761bd3bac6a5d0f5ede90bb30d6e42a41af30d966cf8479"
     },
     {
       "file": "modules/after-effects-20261227.pbmd",
