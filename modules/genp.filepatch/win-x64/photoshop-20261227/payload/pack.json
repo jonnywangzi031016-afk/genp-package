@@ -1,6 +1,6 @@
 {
   "schema": "genp.filepatch.profile-pack/1",
-  "source": "Adobe Photoshop software module photoshop-20261227; split from catalog.json revision 46",
+  "source": "Adobe Photoshop software module photoshop-20261227; split from catalog.json revision 47",
   "profiles": [
     {
       "id": "photoshop.exe|28.0.0.20",

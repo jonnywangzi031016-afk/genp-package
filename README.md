@@ -27,13 +27,13 @@ The complete legal notice, including third-party material and licensing scope, i
 
 ## Latest package set
 
-- Package release/manifest version: **0.2.5**
-- Catalog revision: **46**
-- Software modules: **8**
-- Profiles: **48**
+- Package release/manifest version: **0.2.6**
+- Catalog revision: **47**
+- Software modules: **9**
+- Profiles: **50**
 - Target host platform: **win-x64**
-- Framework: `genp.filepatch` version `1.1.0` (`genp.filepatch-1.1.0-win-x64.pbfw`)
-- Creative Cloud auto-discovery: when the Creative Cloud module is scanned, framework `1.1.0` automatically includes the machine-wide shared Adobe directories on both 64-bit and 32-bit Program Files paths. Users do not need to add C:\ shared-component paths to the scan box.
+- Framework: `genp.filepatch` version `1.2.0` (`genp.filepatch-1.2.0-win-x64.pbfw`)
+- Creative Cloud auto-discovery: when the Creative Cloud module is scanned, framework `1.2.0` automatically includes the machine-wide shared Adobe directories on both 64-bit and 32-bit Program Files paths. Users do not need to add C:\ shared-component paths to the scan box.
 
 ## Repository layout
 
@@ -44,12 +44,13 @@ USAGE.md
 README.md
 packages-manifest.json
 frameworks/
-  genp.filepatch-1.1.0-win-x64.pbfw
-  genp.filepatch/win-x64/1.1.0/          # unpacked framework container
+  genp.filepatch-1.2.0-win-x64.pbfw
+  genp.filepatch/win-x64/1.2.0/          # unpacked framework container
 modules/
   after-effects-20261227.pbmd
   bridge-20261227.pbmd
   creative-cloud-20261227.pbmd
+  illustrator-20261227.pbmd
   lightroom-20261227.pbmd
   media-encoder-20261227.pbmd
   photoshop-20261227.pbmd
@@ -67,23 +68,24 @@ Module archive names intentionally contain only `<software>-<YYYYMMDD>.pbmd`.
 | `after-effects-20261227.pbmd` | Adobe After Effects | 5 | Inherited reviewed profile; installed build 27.0.1.10 matched reviewed patched output and exact plan was verified. |
 | `bridge-20261227.pbmd` | Adobe Bridge | 1 | Inherited reviewed profile; installed build 17.0.2.16 matched reviewed patched output. |
 | `creative-cloud-20261227.pbmd` | Adobe Creative Cloud shared components | 8 | Required shared dependency; **partial coverage only**. Installed `HDpim.dll 6.11.1.6` has no exact profile. |
+| `illustrator-20261227.pbmd` | Adobe Illustrator 2027 | 2 | Newly verified on installed build 31.0.1. Six exact executable rules plus unified-panel text rule reproduced reviewed outputs; patched app passed create/save/export/reopen runtime automation. |
 | `lightroom-20261227.pbmd` | Adobe Lightroom Classic / CC | 6 | Lightroom Classic 16.1 exact profile added and verified on a workspace copy; installed target matched patched output. |
 | `media-encoder-20261227.pbmd` | Adobe Media Encoder | 4 | Inherited reviewed profile; installed build 27.0.1.6 matched reviewed patched output. |
 | `photoshop-20261227.pbmd` | Adobe Photoshop | 15 | Inherited reviewed profiles; installed build 28.1.0.12 and UXP targets matched reviewed patched outputs. |
 | `premiere-pro-20261227.pbmd` | Adobe Premiere Pro | 8 | Inherited reviewed profiles; installed build 27.0.1.7 matched reviewed patched output. |
 | `substance-3d-designer-20261227.pbmd` | Adobe Substance 3D Designer | 1 | New exact profile for build 16.1.2. Output hash verified and local runtime test opened graph editor and 3D/2D views without licensing popup. |
 
-These are the modules checked against software installed on the maintainer's machine. Unverified Acrobat, Illustrator, and InDesign modules were removed rather than presented as working. Creative Cloud is retained because shared Adobe components depend on it, but it is **not** claimed to be fully patched or fully covered.
+These are the modules checked against software installed on the maintainer's machine. Adobe Illustrator 2027 was reinstated with only the two profiles verified against the installed build; Acrobat, InDesign and other unverified inherited modules remain removed. Creative Cloud is retained because shared Adobe components depend on it, but it is **not** claimed to be fully patched or fully covered.
 
 ## Quick start
 
 1. Download/clone this repository separately from Patchbay. For normal use, install Patchbay **v0.2.0 or newer** from its own repository.
 2. Optionally verify files using the PowerShell snippet in [USAGE.md](USAGE.md#4-verify-the-download-recommended).
-3. In Patchbay open **Manage... → Frameworks → Add Framework...** and select `frameworks/genp.filepatch-1.1.0-win-x64.pbfw`.
+3. In Patchbay open **Manage... → Frameworks → Add Framework...** and select `frameworks/genp.filepatch-1.2.0-win-x64.pbfw`.
 4. Open **Manage... → Software Modules → Add Software Modules...** and multi-select the `.pbmd` files you need. Keep Patchbay's unsigned-development-packages option enabled because these packages are unsigned.
 5. Review admitted modules and application selections, then scan only software you are authorized to modify. Review every plan and keep backups/receipts until you confirm normal application behavior.
 
-Creative Cloud shared components commonly live under `C:\Program Files\Common Files\Adobe` and `C:\Program Files (x86)\Common Files\Adobe`, even when the other Adobe applications are installed on another drive. Framework **1.1.0** adds those standard locations automatically for the Creative Cloud module, so a scan rooted only at an application folder such as `D:\Software\Adobe` still reports Creative Cloud targets.
+Creative Cloud shared components commonly live under `C:\Program Files\Common Files\Adobe` and `C:\Program Files (x86)\Common Files\Adobe`, even when the other Adobe applications are installed on another drive. Framework **1.2.0** adds those standard locations automatically for the Creative Cloud module, so a scan rooted only at an application folder such as `D:\Software\Adobe` still reports Creative Cloud targets.
 
 See **[USAGE.md](USAGE.md)** for full desktop/CLI instructions, integrity checking, rollback, coverage notes, and troubleshooting.
 

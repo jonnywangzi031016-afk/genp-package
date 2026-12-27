@@ -1,6 +1,6 @@
 {
   "schema": "genp.filepatch.profile-pack/1",
-  "source": "Adobe Bridge software module bridge-20261227; split from catalog.json revision 46",
+  "source": "Adobe Bridge software module bridge-20261227; split from catalog.json revision 47",
   "profiles": [
     {
       "id": "adobe bridge.exe|17.0.2.16",

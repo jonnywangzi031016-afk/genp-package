@@ -1,6 +1,6 @@
 {
   "schema": "genp.filepatch.profile-pack/1",
-  "source": "Adobe Creative Cloud desktop components (incl. Genuine Validator) software module creative-cloud-20261227; split from catalog.json revision 46",
+  "source": "Adobe Creative Cloud desktop components (incl. Genuine Validator) software module creative-cloud-20261227; split from catalog.json revision 47",
   "profiles": [
     {
       "id": "AppsPanelBL 6.11.0.479",

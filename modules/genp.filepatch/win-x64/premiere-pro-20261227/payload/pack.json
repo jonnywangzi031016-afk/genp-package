@@ -1,6 +1,6 @@
 {
   "schema": "genp.filepatch.profile-pack/1",
-  "source": "Adobe Premiere Pro software module premiere-pro-20261227; split from catalog.json revision 46",
+  "source": "Adobe Premiere Pro software module premiere-pro-20261227; split from catalog.json revision 47",
   "profiles": [
     {
       "id": "adobe premiere pro.exe|27.0.0.88",

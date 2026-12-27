@@ -5,7 +5,7 @@
 ## 1. Prerequisites
 
 - Windows x64.
-- A compatible installation of the separate open-source Patchbay host. **Patchbay v0.2.0 or newer is recommended** because it supports short module names and multi-select module import. Re-import framework `genp.filepatch` **1.1.0** from this package for automatic Creative Cloud shared-path discovery:
+- A compatible installation of the separate open-source Patchbay host. **Patchbay v0.2.0 or newer is recommended** because it supports short module names and multi-select module import. Re-import framework `genp.filepatch` **1.2.0** from this package for automatic Creative Cloud shared-path discovery:
   <https://github.com/jonnywangzi031016-afk/Patchbay/releases/latest>
 - Enough free disk space for backups. Patchbay creates managed backups for modified files.
 - Target software versions matching the profiles listed below. Review the disclaimer and back up important files before importing or applying anything.
@@ -33,12 +33,13 @@ genp-package/
   README.md
   packages-manifest.json
   frameworks/
-    genp.filepatch-1.1.0-win-x64.pbfw
-    genp.filepatch/win-x64/1.1.0/...   # unpacked framework files
+    genp.filepatch-1.2.0-win-x64.pbfw
+    genp.filepatch/win-x64/1.2.0/...   # unpacked framework files
   modules/
     after-effects-20261227.pbmd
     bridge-20261227.pbmd
     creative-cloud-20261227.pbmd
+    illustrator-20261227.pbmd
     lightroom-20261227.pbmd
     media-encoder-20261227.pbmd
     photoshop-20261227.pbmd
@@ -75,7 +76,7 @@ This detects accidental corruption or modification after packaging. It does not 
 ## 5. Import with the Patchbay Desktop UI
 
 1. Start Patchbay. Open **Manage...**.
-2. On the **Frameworks** tab, click **Add Framework...**, navigate to this repository's `frameworks` folder, and select `genp.filepatch-1.1.0-win-x64.pbfw`. If an older `genp.filepatch` framework is installed, remove it first. Confirm `1.1.0` is listed as valid/admitted with runtime and platform `win-x64`.
+2. On the **Frameworks** tab, click **Add Framework...**, navigate to this repository's `frameworks` folder, and select `genp.filepatch-1.2.0-win-x64.pbfw`. If an older `genp.filepatch` framework is installed, remove it first. Confirm `1.2.0` is listed as valid/admitted with runtime and platform `win-x64`.
 3. Switch to the **Software Modules** tab and choose the `genp.filepatch` framework in the **Framework:** dropdown.
 4. Click **Add Software Modules...** (Chinese UI: **添加软件模块（可多选）...**). In the file dialog select one, several, or all `.pbmd` files under `modules` using Ctrl/Shift-click or Ctrl+A. Example: select `photoshop-20261227.pbmd` and `creative-cloud-20261227.pbmd` together for a single batch import.
 5. Patchbay validates and installs each selected package independently. Successfully installed modules appear as **admitted / 已准入**. If a selected file is invalid, the remaining valid packages are still installed and a summary lists the failed file and reason.
@@ -86,7 +87,7 @@ Import only the modules you need. For installations where multiple Adobe applica
 
 ### Automatic Creative Cloud shared-component scanning
 
-Creative Cloud shared files are normally not under the same folder as the other Adobe applications. With framework `genp.filepatch` **1.1.0**, scanning the `creative-cloud-20261227` module automatically adds the standard machine-wide Adobe shared roots derived from Windows environment variables:
+Creative Cloud shared files are normally not under the same folder as the other Adobe applications. With framework `genp.filepatch` **1.2.0**, scanning the `creative-cloud-20261227` module automatically adds the standard machine-wide Adobe shared roots derived from Windows environment variables:
 
 - `%CommonProgramFiles%\Adobe` and `%CommonProgramW6432%\Adobe` — typically `C:\Program Files\Common Files\Adobe` (for example CCX Start extensions under `UXP\extensions`).
 - `%CommonProgramFiles(x86)%\Adobe` — typically `C:\Program Files (x86)\Common Files\Adobe` (for example AppsPanelBL, ContainerBL, HDpim and Genuine Validator under `Adobe Desktop Common`).
@@ -102,13 +103,14 @@ The CLI is installed separately by Patchbay. In the examples below, `$patchbay` 
 $patchbay = 'C:\path\to\patchbay\cli\patchbay.exe'
 
 # 1. Install the framework.
-& $patchbay framework install .\frameworks\genp.filepatch-1.1.0-win-x64.pbfw --allow-unsigned-dev
+& $patchbay framework install .\frameworks\genp.filepatch-1.2.0-win-x64.pbfw --allow-unsigned-dev
 
 # 2. Install modules one by one. Adjust the list to only what you trust and need.
 $modules = @(
     '.\modules\after-effects-20261227.pbmd',
     '.\modules\bridge-20261227.pbmd',
     '.\modules\creative-cloud-20261227.pbmd',
+    '.\modules\illustrator-20261227.pbmd',
     '.\modules\lightroom-20261227.pbmd',
     '.\modules\media-encoder-20261227.pbmd',
     '.\modules\photoshop-20261227.pbmd',
@@ -127,20 +129,34 @@ The multi-select file picker is a desktop UI feature; the CLI `module install` c
 
 ## 7. What Is Included
 
-Catalog revision 46 contains **8 software modules and 48 profiles**. Versions listed are those declared by the package, and status reflects local verification only.
+Catalog revision 47 contains **9 software modules and 50 profiles**. Versions listed are those declared by the package, and status reflects local verification only.
 
 | Module file | Software | Profiles | Coverage and status |
 |---|---|---:|---|
 | `after-effects-20261227.pbmd` | Adobe After Effects | 5 | Inherited reviewed profile; installed build 27.0.1.10 matched the reviewed patched output and exact plan was verified. |
 | `bridge-20261227.pbmd` | Adobe Bridge | 1 | Inherited reviewed profile; installed build 17.0.2.16 matched the reviewed patched output. |
 | `creative-cloud-20261227.pbmd` | Adobe Creative Cloud shared components | 8 | Retained because it is a required shared runtime dependency. **Partial coverage only** — see Section 9. |
+| `illustrator-20261227.pbmd` | Adobe Illustrator 2027 | 2 | Newly verified exact profiles for installed build 31.0.1 (catalog executable version 31.0.1.8) and its UXP unified-panel bundle. Patched app passed create/save/export/reopen runtime automation. |
 | `lightroom-20261227.pbmd` | Adobe Lightroom Classic / CC | 6 | Lightroom Classic 16.1 exact profile was added and verified on a workspace copy; installed target matched patched output. |
 | `media-encoder-20261227.pbmd` | Adobe Media Encoder | 4 | Inherited reviewed profile enabled for default scanning; installed build 27.0.1.6 matched patched output. |
 | `photoshop-20261227.pbmd` | Adobe Photoshop | 15 | Inherited reviewed profiles; installed build 28.1.0.12 and UXP targets matched reviewed patched outputs. |
 | `premiere-pro-20261227.pbmd` | Adobe Premiere Pro | 8 | Inherited reviewed profiles enabled for default scanning; installed build 27.0.1.7 matched patched output. |
 | `substance-3d-designer-20261227.pbmd` | Adobe Substance 3D Designer | 1 | New exact profile for build 16.1.2. Complete output hash verified; rebuilt executable opened the graph editor and 3D/2D views without a licensing popup during local testing. Save/export paths were not exhaustively regression-tested. |
 
-This is not a complete catalog for all Adobe software. Acrobat, Illustrator, InDesign and other unverified inherited modules were intentionally removed.
+This is not a complete catalog for all Adobe software. Illustrator 2027 was restored only after its installed executable and UXP asset were matched, patched and runtime-tested; Acrobat, InDesign and other unverified inherited modules remain removed.
+
+### Notes on Adobe Illustrator 2027
+
+The `illustrator-20261227` module contains exactly two profiles verified against the installed Illustrator 2027 build:
+
+- `illustrator.exe|31.0.1.8` targets `Support Files\Contents\Windows\Illustrator.exe` (file version `31.0.1`, 55,907,320 bytes). Its six exact byte rules cover the license/status logic and produce the complete reviewed output hash:
+  - Original SHA-256: `F5041E871F8C629606E9733494408E2448E04DDFBCA267087FAE085E6A6A155B`
+  - Verified patched SHA-256: `F668C579D66C9135BFA73E109C7AC65CE8238961B89FEF91864F6998169E054F`
+- `524.js|Illustrator 2027` targets `Support Files\Required\UXP\extensions\com.adobe.unifiedpanel\js\524.js`. One exact text rule changes the account-panel license-mode fallback to `PAID`:
+  - Original SHA-256: `A9202B15474E4149F5C230D43BFBF89862513C80B4D26D245956D284C1E0A303`
+  - Verified patched SHA-256: `F12B953F47E6FB3A127FF0ED501AFE85A85C4B902E48BFC7B6608E776062CBB3`
+
+Local runtime validation on the patched installation started Illustrator with its main window responding. Illustrator COM automation then created a 240x180 document containing a rectangle, saved an AI file, exported a valid 240x180 PNG, reopened the AI file and read back one page item. No Adobe licensing workflow popup was observed. These hashes apply only to this exact build; other releases or already-modified files are not covered.
 
 ## 8. Typical Workflow in Patchbay
 
@@ -160,7 +176,7 @@ However, **Creative Cloud is not fully cracked or fully covered**:
 
 - Reviewed installed targets that match the included profiles are recognized as patched.
 - Installed `HDpim.dll 6.11.1.6` has **no exact profile** in this release. The older `HDpim 6.11.0.478` profile is treated only as an adaptive candidate and must not be presented as verified support for 6.11.1.6.
-- Framework `1.1.0` finds these shared targets automatically through Creative Cloud auto-discovery. The automatic roots do not add new profiles and do not change the coverage limitation above.
+- Framework `1.2.0` finds these shared targets automatically through Creative Cloud auto-discovery. The automatic roots do not add new profiles and do not change the coverage limitation above.
 
 ## 10. Updating, Removing, and Recovering
 

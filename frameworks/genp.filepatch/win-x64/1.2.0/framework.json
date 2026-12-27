@@ -3,14 +3,14 @@
   "id": "genp.filepatch",
   "displayName": "GenP File Patch",
   "description": "Deterministic on-disk byte and text patching with original backups and full-output verification. Creative Cloud module discovery automatically includes Windows shared Adobe component roots.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "publisher": {
     "id": "genp-core",
     "name": "GenP Core Team"
   },
   "hostApi": ">=1.0.0 <2.0.0",
   "scope": {
-    "summary": "File patching for Adobe applications validated on this machine: software modules for Photoshop, Bridge, Lightroom, After Effects, Premiere Pro, Media Encoder, Substance 3D Designer and the required Creative Cloud shared components (partial coverage; see module notes).",
+    "summary": "File patching for Adobe applications validated on this machine: software modules for Photoshop, Illustrator, Bridge, Lightroom, After Effects, Premiere Pro, Media Encoder, Substance 3D Designer and the required Creative Cloud shared components (partial coverage; see module notes).",
     "apps": [
       {
         "id": "adobe.photoshop",
@@ -27,6 +27,10 @@
       {
         "id": "adobe.after-effects",
         "name": "Adobe After Effects"
+      },
+      {
+        "id": "adobe.illustrator",
+        "name": "Adobe Illustrator"
       },
       {
         "id": "adobe.premiere-pro",
