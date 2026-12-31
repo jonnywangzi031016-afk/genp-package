@@ -1,6 +1,6 @@
 {
   "schema": "genp.filepatch.profile-pack/1",
-  "source": "Adobe Illustrator software module illustrator-20261227; split from catalog.json revision 47",
+  "source": "Adobe Illustrator software module illustrator-20261227; split from catalog.json revision 48",
   "profiles": [
     {
       "id": "illustrator.exe|31.0.1.8",

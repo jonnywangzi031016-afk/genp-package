@@ -1,6 +1,6 @@
 {
   "schema": "genp.filepatch.profile-pack/1",
-  "source": "Adobe Media Encoder software module media-encoder-20261227; split from catalog.json revision 47",
+  "source": "Adobe Media Encoder software module media-encoder-20261227; split from catalog.json revision 48",
   "profiles": [
     {
       "id": "adobe media encoder.exe|27.0.0.72",

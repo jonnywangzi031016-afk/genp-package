@@ -129,13 +129,13 @@ The multi-select file picker is a desktop UI feature; the CLI `module install` c
 
 ## 7. What Is Included
 
-Catalog revision 47 contains **9 software modules and 50 profiles**. Versions listed are those declared by the package, and status reflects local verification only.
+Catalog revision 48 contains **9 software modules and 51 profiles**. Versions listed are those declared by the package, and status reflects local verification only.
 
 | Module file | Software | Profiles | Coverage and status |
 |---|---|---:|---|
 | `after-effects-20261227.pbmd` | Adobe After Effects | 5 | Inherited reviewed profile; installed build 27.0.1.10 matched the reviewed patched output and exact plan was verified. |
 | `bridge-20261227.pbmd` | Adobe Bridge | 1 | Inherited reviewed profile; installed build 17.0.2.16 matched the reviewed patched output. |
-| `creative-cloud-20261227.pbmd` | Adobe Creative Cloud shared components | 8 | Retained because it is a required shared runtime dependency. **Partial coverage only** — see Section 9. |
+| `creative-cloud-20261227.pbmd` | Adobe Creative Cloud shared components | 9 | Retained because it is a required shared runtime dependency. Includes a new exact `HDpim.dll 6.11.1.6` profile verified against the recovered signed original and reviewed patched output — see Section 9. |
 | `illustrator-20261227.pbmd` | Adobe Illustrator 2027 | 2 | Newly verified exact profiles for installed build 31.0.1 (catalog executable version 31.0.1.8) and its UXP unified-panel bundle. Patched app passed create/save/export/reopen runtime automation. |
 | `lightroom-20261227.pbmd` | Adobe Lightroom Classic / CC | 6 | Lightroom Classic 16.1 exact profile was added and verified on a workspace copy; installed target matched patched output. |
 | `media-encoder-20261227.pbmd` | Adobe Media Encoder | 4 | Inherited reviewed profile enabled for default scanning; installed build 27.0.1.6 matched patched output. |
@@ -168,15 +168,17 @@ Local runtime validation on the patched installation started Illustrator with it
 
 The exact commands and UI labels may evolve with Patchbay. This guide targets the host's v0.2.x interface.
 
-## 9. Creative Cloud Coverage Limitation
+## 9. Creative Cloud Coverage Notes
 
-Creative Cloud is a shared dependency for other Adobe applications, which is why its module is included. It contains eight profiles: AppsPanelBL, HDpim, ContainerBL variants, Genuine Validator, and three CCX Start text profiles.
+Creative Cloud is a shared dependency for other Adobe applications, which is why its module is included. It contains nine profiles: AppsPanelBL, HDpim 6.11.0.478, HDpim 6.11.1.6, ContainerBL variants, Genuine Validator, and three CCX Start text profiles.
 
-However, **Creative Cloud is not fully cracked or fully covered**:
-
-- Reviewed installed targets that match the included profiles are recognized as patched.
-- Installed `HDpim.dll 6.11.1.6` has **no exact profile** in this release. The older `HDpim 6.11.0.478` profile is treated only as an adaptive candidate and must not be presented as verified support for 6.11.1.6.
-- Framework `1.2.0` finds these shared targets automatically through Creative Cloud auto-discovery. The automatic roots do not add new profiles and do not change the coverage limitation above.
+- Reviewed installed targets that match the included original or patched hashes are recognized as patched.
+- The new `HDpim 6.11.1.6` profile targets `Adobe Desktop Common\HDBox\HDpim.dll` (3,554,792 bytes) with three exact x86 rules: `Acc3HDPIM`, `PimCore1`, and `PimOSRange611`.
+  - Recovered original SHA-256: `FE782426C5D675513933E249A63CE9103F864A0A7FF424005BF7522A2BE9544C`
+  - Verified patched SHA-256: `1B65AB2C7E8F98C8A08559F0FC546BADE84E454C79179F83047654C435994F00`
+  - The recovered original independently validates with a valid **Adobe Inc. Authenticode signature**. The installed modified file validates as `HashMismatch`, and reapplying the three rules reproduces its SHA-256 byte-for-byte. An installation that was already patched by an older GenP rule set is therefore recognized as `patched` instead of `adaptive-candidate`.
+- HDpim is a shared Creative Cloud installer/update component. This validation did not perform a full Creative Cloud reinstall test. Coverage remains exact-hash and exact-version limited; other or newer HDpim builds are not automatically supported.
+- Framework `1.2.0` finds these shared targets automatically through Creative Cloud auto-discovery. The automatic roots do not add new profiles.
 
 ## 10. Updating, Removing, and Recovering
 

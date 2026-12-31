@@ -1,6 +1,6 @@
 {
   "schema": "genp.filepatch.profile-pack/1",
-  "source": "Adobe Creative Cloud desktop components (incl. Genuine Validator) software module creative-cloud-20261227; split from catalog.json revision 47",
+  "source": "Adobe Creative Cloud desktop components (incl. Genuine Validator) software module creative-cloud-20261227; split from catalog.json revision 48",
   "profiles": [
     {
       "id": "AppsPanelBL 6.11.0.479",
@@ -397,6 +397,38 @@
       "rebaseAnchors": [],
       "rebaseMachine": 0,
       "rebaseLayoutSha256": "",
+      "appId": "adobe.creative-cloud"
+    },
+    {
+      "id": "HDpim 6.11.1.6",
+      "fileName": "HDpim.dll",
+      "pathSuffix": "Adobe Desktop Common\\HDBox\\HDpim.dll",
+      "version": "6.11.1.6",
+      "originalSha256": "FE782426C5D675513933E249A63CE9103F864A0A7FF424005BF7522A2BE9544C",
+      "patchedSha256": "1B65AB2C7E8F98C8A08559F0FC546BADE84E454C79179F83047654C435994F00",
+      "rules": [
+        {
+          "name": "Acc3HDPIM",
+          "find": "837E2C018B7424380F858903000083782C000F857F030000",
+          "replace": "837E2C018B742438E98A0300009083782C000F857F030000"
+        },
+        {
+          "name": "PimCore1",
+          "find": "8BF0E8????????83FEFF0F84????000083",
+          "replace": "8BF0E8????????83FEFF660F1F44000083"
+        },
+        {
+          "name": "PimOSRange611",
+          "find": "8B4F0483C130E84277000085C00F84370200008D8D34FFFFFF",
+          "replace": "8B4F0483C130E84277000085C090E9370200008D8D34FFFFFF"
+        }
+      ],
+      "textRules": [],
+      "evidence": "Patchbay local verification 2026-12-31: the installed Adobe HDpim.dll 6.11.1.6 (x86) already contained the archived x86 Acc3HDPIM, PimCore1 and PimOSRange611 patched byte patterns exactly once each. Inverting those three replacements recovered original SHA-256 FE782426C5D675513933E249A63CE9103F864A0A7FF424005BF7522A2BE9544C, which independently validates with a valid Adobe Inc. Authenticode signature; the installed modified file validates as HashMismatch. Reapplying the three exact rules to the recovered original reproduces installed SHA-256 1B65AB2C7E8F98C8A08559F0FC546BADE84E454C79179F83047654C435994F00 byte-for-byte. This exact profile recognizes both the signed original and the already-patched output. HDpim is Creative Cloud's shared installer/update component; no clean-machine reinstall runtime test was performed.",
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [],
       "appId": "adobe.creative-cloud"
     }
   ]

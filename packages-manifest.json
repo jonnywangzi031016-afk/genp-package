@@ -1,16 +1,16 @@
 {
   "product": "genp-package",
-  "version": "0.2.6",
-  "builtUtc": "2026-12-27T03:28:27.734328+00:00",
+  "version": "0.2.7",
+  "builtUtc": "2026-12-31T14:59:01.017749+00:00",
   "kind": "separate-frameworks-and-software-modules",
   "moduleClassification": "software-name",
-  "catalogRevision": 47,
-  "profileCount": 50,
+  "catalogRevision": 48,
+  "profileCount": 51,
   "files": [
     {
       "file": "DISCLAIMER.md",
-      "bytes": 6466,
-      "sha256": "d8504e9618047aec61b1743bea8f7e99dc5137f73ca968bf7d0ca92d59f2fa2d"
+      "bytes": 6541,
+      "sha256": "1d1bdfddb126e1a6727ebbc07239b2e552a9c11fff51270945900c8458a23747"
     },
     {
       "file": "LICENSE",
@@ -19,13 +19,13 @@
     },
     {
       "file": "README.md",
-      "bytes": 10122,
-      "sha256": "b71689c0ee3893b36dd69c8d085309bac5745acd1c9704853190a6dc0ff704cc"
+      "bytes": 10560,
+      "sha256": "6b5d476edb9fea03eea12dc43d52b52efc8194964f666bc9d363685e8b47b3e7"
     },
     {
       "file": "USAGE.md",
-      "bytes": 16956,
-      "sha256": "f25c6310ab105af3634e2d38abdeb46da8817afcb94ded10033956fcfe0cd97b"
+      "bytes": 17752,
+      "sha256": "d37ddfc584cc7f6892229b738a2383513895309d8ebc3152207f10397ab5627a"
     },
     {
       "file": "frameworks/genp.filepatch-1.2.0-win-x64.pbfw",
@@ -64,138 +64,138 @@
     },
     {
       "file": "modules/after-effects-20261227.pbmd",
-      "bytes": 4270,
-      "sha256": "bab7dee90b0e8caccf5b3f1de07e952ebbbab5057cd7b229715f90eb1ebb3f53"
+      "bytes": 4269,
+      "sha256": "d8f2cd07d5a73b898f091df4e2d1a9acb6b0e7c040a26c4bbeb112e389c68f6e"
     },
     {
       "file": "modules/bridge-20261227.pbmd",
       "bytes": 1334,
-      "sha256": "87a3b1e78efa4e366568cb991d824f1c425ecea5fa2a2dd052104948ffcb3db6"
+      "sha256": "60a571c4d5c329c9bb4957699c0d1808f3e4ed3df98d8d55992f6911e007d6bf"
     },
     {
       "file": "modules/creative-cloud-20261227.pbmd",
-      "bytes": 5699,
-      "sha256": "29f30035a711211c921989f787b367983e92d8bafe11aefd0499a5a30ef7210e"
+      "bytes": 6203,
+      "sha256": "d96316424855faa9d5054394dd308d53524ea3ff8a5b6eb9b742cc3930e7624d"
     },
     {
       "file": "modules/genp.filepatch/win-x64/after-effects-20261227/module.json",
       "bytes": 992,
-      "sha256": "d6bb54843dd4253cf3d8ad5e10bcb2efc3a8e088b51fed8c5b424d746ff7ecc5"
+      "sha256": "e34c09fce290a6ed520704629132b27a0292fff0d045da684658d89fa433debd"
     },
     {
       "file": "modules/genp.filepatch/win-x64/after-effects-20261227/payload/pack.json",
       "bytes": 29676,
-      "sha256": "3d5cf78f7fa6e7eca3443cf3828487764f3a33273508e253b91f7f74e564879d"
+      "sha256": "c023461658ec9c4617c027aa01433d8a47fc566e9a54e1f88e5b026fb5aa72e6"
     },
     {
       "file": "modules/genp.filepatch/win-x64/bridge-20261227/module.json",
       "bytes": 876,
-      "sha256": "8256b6c3df2c643585561a128d7456cbedc61ea62dd14c0d48380924a64563c2"
+      "sha256": "a1731a6a94f85bc24461bb981c33b53195c9573377c9ee0b5a549ccc09e2c471"
     },
     {
       "file": "modules/genp.filepatch/win-x64/bridge-20261227/payload/pack.json",
       "bytes": 1616,
-      "sha256": "1848e2d58a731f48d620eca1c0d86043331557c373d181734cee03fb3978e265"
+      "sha256": "1bb58ec98072f7851ccca70ffebd2eebf2c52ad2284b3ac2878ed8bda4c92d27"
     },
     {
       "file": "modules/genp.filepatch/win-x64/creative-cloud-20261227/module.json",
       "bytes": 1109,
-      "sha256": "bb13a124a31317a023d61ae79edd32eacff8f2214f4d86b6451a9b88588a7005"
+      "sha256": "f04b10a73d969bc12c78f6bf3a8cfc06a821b2fb08133960ba05fb6eab51f3ad"
     },
     {
       "file": "modules/genp.filepatch/win-x64/creative-cloud-20261227/payload/pack.json",
-      "bytes": 25502,
-      "sha256": "b10dadac2f9b640cadfba9a2555bf8c178d2101c37333324affa2c8d862803ee"
+      "bytes": 27463,
+      "sha256": "45a60dd0852c528ed935c771f3471464e15c235a08a38a1ba0324ff63a579e04"
     },
     {
       "file": "modules/genp.filepatch/win-x64/illustrator-20261227/module.json",
       "bytes": 917,
-      "sha256": "2db7fd8d255a76159e08be3aca4f3fca1176b7487d0206a829b9063c29de06f1"
+      "sha256": "a9a3a0a6e9f629c1014cccdb4b712d27800a3412114cc03f29ec2bffa1108ced"
     },
     {
       "file": "modules/genp.filepatch/win-x64/illustrator-20261227/payload/pack.json",
       "bytes": 9360,
-      "sha256": "f7f6d58f91f2fefbdee920295c1acd873f1b6875a6118eab36c54fa0fc07d7f2"
+      "sha256": "ea1c66adbba660ffb9a6c3ed909b12aa1168a3ab67f15be49f5c1057aa0a0026"
     },
     {
       "file": "modules/genp.filepatch/win-x64/lightroom-20261227/module.json",
       "bytes": 1018,
-      "sha256": "9a816d6355f08f9cc4e5710368845106dd836542730e67a9dcccde3a80595e6a"
+      "sha256": "e0b05f7ff409101b4adfab2ddbf81cd6758811d75e60eaa9a7b0ad0a82ac6986"
     },
     {
       "file": "modules/genp.filepatch/win-x64/lightroom-20261227/payload/pack.json",
       "bytes": 12605,
-      "sha256": "33315c68218bc25a229faa4758fd8af64334c0b5e3f700de62882835219aba0e"
+      "sha256": "5a58267b8b69ca88740740a538a83e4335d71f79d61d427ea8aee8440bde998d"
     },
     {
       "file": "modules/genp.filepatch/win-x64/media-encoder-20261227/module.json",
       "bytes": 974,
-      "sha256": "0b7b096f11aeabb4262fba612df640aaa583e4e763fa5059b664fe395a1d99c1"
+      "sha256": "f9457a513fafb2704f8ed51fb6da2bf6842a44a3e4133c9912686d0279cd5a97"
     },
     {
       "file": "modules/genp.filepatch/win-x64/media-encoder-20261227/payload/pack.json",
       "bytes": 32757,
-      "sha256": "43ab2a2c0e147c120b57c4532795a5ffbc4de31f6eb3d74154387a1ecb676e37"
+      "sha256": "9e30d0dd696bdf8ca37bf25d1226bd2fd3ddc1452d321651b5042feeab278cab"
     },
     {
       "file": "modules/genp.filepatch/win-x64/photoshop-20261227/module.json",
       "bytes": 1018,
-      "sha256": "4dc0f03d20ae94f3344296d6485eccce9db2ebcd9b54ea453ce6cdd0dbf78de6"
+      "sha256": "90096da4b60dae51762d24198682a3e536c169a03c3a35b4991e15d36c116e49"
     },
     {
       "file": "modules/genp.filepatch/win-x64/photoshop-20261227/payload/pack.json",
       "bytes": 45779,
-      "sha256": "32e9473518a816dfd632f322be1f3277c34ead69256c25da9f3f4c4857a924c3"
+      "sha256": "02de552f47b24dd258f930db0565efb39187d758ea1f2d3b9cce4d85359219a1"
     },
     {
       "file": "modules/genp.filepatch/win-x64/premiere-pro-20261227/module.json",
       "bytes": 1006,
-      "sha256": "3896148591ccf3eecf90a9aee295d8ed7cfad32411d77a9d27a5a223e99bc783"
+      "sha256": "c183f7d3f4e0cb7e514212301f082b1b2d965cbd5571f5ca1ea5ffa9abdc1cfd"
     },
     {
       "file": "modules/genp.filepatch/win-x64/premiere-pro-20261227/payload/pack.json",
       "bytes": 33440,
-      "sha256": "8361f099a62e3df5d1770479afc0a625e89444cb6756ae0f1f01e56e5a40a3b8"
+      "sha256": "dc7317a8aaff963d78c9fb18a809a963373217cea83d53e6774a62c4f598254c"
     },
     {
       "file": "modules/genp.filepatch/win-x64/substance-3d-designer-20261227/module.json",
       "bytes": 948,
-      "sha256": "1bc713db672686d9076ebe8bbb478ec5f1fe1015616dcda1f4743bdff8ff691f"
+      "sha256": "92b1c316579c17e423ae281c848961f12526319dc4c61120420e07a3365603ea"
     },
     {
       "file": "modules/genp.filepatch/win-x64/substance-3d-designer-20261227/payload/pack.json",
       "bytes": 3037,
-      "sha256": "823f397cae71e941e1f01973d4e718a322e61d3bebce492f5b82a0c7cf3b72dd"
+      "sha256": "3a6f2710488d6b9a1c72f8d69462b4bc29bae42e9669a040769b8f852d7ab587"
     },
     {
       "file": "modules/illustrator-20261227.pbmd",
-      "bytes": 3072,
-      "sha256": "43a802862276be296971ac0eb15e43261356cf6ca813c23d348f81dbe35ed261"
+      "bytes": 3070,
+      "sha256": "a83fd680d96b3176808dc7aa6b95ce8f3baa117ba0672323297f22af80affe35"
     },
     {
       "file": "modules/lightroom-20261227.pbmd",
-      "bytes": 3100,
-      "sha256": "bbe16859a340d67217e6f09d70417b089020f3e34f1f7c5d86e0c31da2039bce"
+      "bytes": 3104,
+      "sha256": "0f0ada0ba272332da39f5ea9686ecc6f35dea82f963288232d0a62c4321f4737"
     },
     {
       "file": "modules/media-encoder-20261227.pbmd",
-      "bytes": 4291,
-      "sha256": "d072614261391bb2c600056522b474fc413222c275c66d70d0828a66ae5e36a2"
+      "bytes": 4290,
+      "sha256": "67fc0041911751c0611228967f22041ebd5e6591bc375ba356ecec8f2df56baf"
     },
     {
       "file": "modules/photoshop-20261227.pbmd",
-      "bytes": 6349,
-      "sha256": "d3ae50374678502e7ca3210aeb20714ec323220db88b1d654321a75d2dbb6127"
+      "bytes": 6351,
+      "sha256": "7db598b08d7799449d7c772a3ce0ff33802aa840eb2177fa67ffad6e87956166"
     },
     {
       "file": "modules/premiere-pro-20261227.pbmd",
-      "bytes": 4850,
-      "sha256": "f3bfa80e2e30550aa54bc43cd89802df9ff2d44dfa4edd314fade3b376ebced6"
+      "bytes": 4848,
+      "sha256": "ef2e270ec40eb444f77bf6ef53bf4ba79753e063ebddb73e735bcad30dbcdd64"
     },
     {
       "file": "modules/substance-3d-designer-20261227.pbmd",
-      "bytes": 1736,
-      "sha256": "c2e794eb25b7a6778558252907e5d2bc1366445a37c0ffe48712d1490e45efba"
+      "bytes": 1742,
+      "sha256": "96df0d5fbed4f77c61072c442a1c781fe62f878d96ae0f1f3be6d29a79642190"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": "genp.filepatch.profile-pack/1",
-  "source": "Adobe Substance 3D Designer software module substance-3d-designer-20261227; split from catalog.json revision 47",
+  "source": "Adobe Substance 3D Designer software module substance-3d-designer-20261227; split from catalog.json revision 48",
   "profiles": [
     {
       "id": "adobe substance 3d designer.exe|16.1.2",

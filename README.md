@@ -13,7 +13,7 @@
 - **No affiliation or endorsement.** This repository is not affiliated with, endorsed by, sponsored by, or connected to Adobe Inc., any Adobe product or service, the original GenP project, the Patchbay host project, or any other vendor, publisher, or community. All product names and trademarks belong to their respective owners.
 - **No encouragement of unlawful use.** We do not encourage or support software piracy, copyright infringement, unauthorized access, or any unlawful use. Do not use this repository unless you own the affected software and devices or have clear permission to modify them, and unless your intended use is lawful in your jurisdiction. Modifying proprietary software may violate license agreements, terms of service, or local law.
 - **No warranty.** This repository and every file in it are provided **"AS IS"** and **"AS AVAILABLE"**, without express or implied warranties of any kind, including merchantability, fitness for a particular purpose, title, non-infringement, accuracy, completeness, compatibility, or uninterrupted operation. No rule is guaranteed to work, remain available, or produce any particular result.
-- **Your responsibility and risk.** You are solely responsible for reviewing packages, verifying hashes, determining whether your use is permitted, and backing up important files. File patching can corrupt software, cause crashes, break updates, or prevent applications from starting. Some modules are inherited, partial, or exact-version-only; Creative Cloud in particular is **not fully covered** and must not be described as fully patched.
+- **Your responsibility and risk.** You are solely responsible for reviewing packages, verifying hashes, determining whether your use is permitted, and backing up important files. File patching can corrupt software, cause crashes, break updates, or prevent applications from starting. Some modules are inherited or exact-version-only; coverage applies only to the original and patched hashes explicitly listed in each profile. Other builds and future updates remain uncovered unless a matching profile is added.
 - **Limitation of liability.** To the fullest extent permitted by law, the authors, maintainers, and contributors are not liable for any direct, indirect, incidental, special, consequential, or exemplary damages, or for loss of data, profits, access, goodwill, or business, software or hardware damage, legal claims, or other harm arising from this repository or its use, even if advised of the possibility of such damage.
 
 The complete legal notice, including third-party material and licensing scope, is in **[DISCLAIMER.md](DISCLAIMER.md)**. **By downloading, installing, importing, or using any part of this repository, you acknowledge that you have read and accepted this disclaimer and assume full responsibility for your actions and their consequences. If you do not agree, do not use it.**
@@ -27,10 +27,10 @@ The complete legal notice, including third-party material and licensing scope, i
 
 ## Latest package set
 
-- Package release/manifest version: **0.2.6**
-- Catalog revision: **47**
+- Package release/manifest version: **0.2.7**
+- Catalog revision: **48**
 - Software modules: **9**
-- Profiles: **50**
+- Profiles: **51**
 - Target host platform: **win-x64**
 - Framework: `genp.filepatch` version `1.2.0` (`genp.filepatch-1.2.0-win-x64.pbfw`)
 - Creative Cloud auto-discovery: when the Creative Cloud module is scanned, framework `1.2.0` automatically includes the machine-wide shared Adobe directories on both 64-bit and 32-bit Program Files paths. Users do not need to add C:\ shared-component paths to the scan box.
@@ -67,7 +67,7 @@ Module archive names intentionally contain only `<software>-<YYYYMMDD>.pbmd`.
 |---|---|---:|---|
 | `after-effects-20261227.pbmd` | Adobe After Effects | 5 | Inherited reviewed profile; installed build 27.0.1.10 matched reviewed patched output and exact plan was verified. |
 | `bridge-20261227.pbmd` | Adobe Bridge | 1 | Inherited reviewed profile; installed build 17.0.2.16 matched reviewed patched output. |
-| `creative-cloud-20261227.pbmd` | Adobe Creative Cloud shared components | 8 | Required shared dependency; **partial coverage only**. Installed `HDpim.dll 6.11.1.6` has no exact profile. |
+| `creative-cloud-20261227.pbmd` | Adobe Creative Cloud shared components | 9 | Required shared dependency. New exact `HDpim.dll 6.11.1.6` profile covers the recovered Adobe-signed original and the verified patched output; other listed component profiles remain exact-build limited. |
 | `illustrator-20261227.pbmd` | Adobe Illustrator 2027 | 2 | Newly verified on installed build 31.0.1. Six exact executable rules plus unified-panel text rule reproduced reviewed outputs; patched app passed create/save/export/reopen runtime automation. |
 | `lightroom-20261227.pbmd` | Adobe Lightroom Classic / CC | 6 | Lightroom Classic 16.1 exact profile added and verified on a workspace copy; installed target matched patched output. |
 | `media-encoder-20261227.pbmd` | Adobe Media Encoder | 4 | Inherited reviewed profile; installed build 27.0.1.6 matched reviewed patched output. |
@@ -75,7 +75,7 @@ Module archive names intentionally contain only `<software>-<YYYYMMDD>.pbmd`.
 | `premiere-pro-20261227.pbmd` | Adobe Premiere Pro | 8 | Inherited reviewed profiles; installed build 27.0.1.7 matched reviewed patched output. |
 | `substance-3d-designer-20261227.pbmd` | Adobe Substance 3D Designer | 1 | New exact profile for build 16.1.2. Output hash verified and local runtime test opened graph editor and 3D/2D views without licensing popup. |
 
-These are the modules checked against software installed on the maintainer's machine. Adobe Illustrator 2027 was reinstated with only the two profiles verified against the installed build; Acrobat, InDesign and other unverified inherited modules remain removed. Creative Cloud is retained because shared Adobe components depend on it, but it is **not** claimed to be fully patched or fully covered.
+These are the modules checked against software installed on the maintainer's machine. Adobe Illustrator 2027 was reinstated with only the two profiles verified against the installed build; Acrobat, InDesign and other unverified inherited modules remain removed. Creative Cloud is retained because shared Adobe components depend on it. Its `HDpim 6.11.1.6` exact profile was recovered by inverting the archived x86 patch on the installed file: the reconstructed original validates with a valid Adobe Inc. Authenticode signature, and reapplying the three rules reproduces the installed modified SHA-256 exactly. Coverage is still limited to the recorded hashes and versions.
 
 ## Quick start
 

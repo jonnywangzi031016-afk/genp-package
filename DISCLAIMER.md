@@ -34,7 +34,7 @@ By downloading, installing, importing, or using any part of this repository, you
 ## 4. Known Coverage Limitations
 
 - The repository is intentionally limited to modules that were checked against software installed on the maintainer's test machine. It is not a complete catalog for every Adobe product or version.
-- **Creative Cloud is only partially covered.** Its module is retained because shared Creative Cloud components are required by other applications. Existing reviewed targets may match, but installed `HDpim.dll 6.11.1.6` is not covered by an exact profile; the older `6.11.0.478` profile is only an adaptive candidate. Do not treat Creative Cloud as fully patched or fully compatible.
+- **Coverage is limited to recorded hashes and versions.** The Creative Cloud module includes an exact `HDpim.dll 6.11.1.6` profile whose recovered original validates with an Adobe Authenticode signature and whose patched output matches the reviewed hash. This does not claim compatibility with other HDpim builds, future updates, or every Creative Cloud component. Any file not matching a listed original or patched hash is outside the reviewed profile set.
 - Inherited modules that were not verified locally have been removed to avoid misleading claims. Historical material under development branches or archives is not a supported release.
 
 ## 5. Limitation of Liability

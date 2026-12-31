@@ -1,6 +1,6 @@
 {
   "schema": "genp.filepatch.profile-pack/1",
-  "source": "Adobe Lightroom (Classic / CC) software module lightroom-20261227; split from catalog.json revision 47",
+  "source": "Adobe Lightroom (Classic / CC) software module lightroom-20261227; split from catalog.json revision 48",
   "profiles": [
     {
       "id": "lightroom_classic.exe|16.0.0.13",
