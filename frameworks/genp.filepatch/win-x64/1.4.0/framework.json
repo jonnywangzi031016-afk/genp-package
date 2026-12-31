@@ -3,14 +3,14 @@
   "id": "genp.filepatch",
   "displayName": "GenP File Patch",
   "description": "Deterministic on-disk byte and text patching with original backups and full-output verification. Creative Cloud module discovery automatically includes Windows shared Adobe component roots.",
-  "version": "1.2.0",
+  "version": "1.4.0",
   "publisher": {
     "id": "genp-core",
     "name": "GenP Core Team"
   },
   "hostApi": ">=1.0.0 <2.0.0",
   "scope": {
-    "summary": "File patching for Adobe applications validated on this machine: software modules for Photoshop, Illustrator, Bridge, Lightroom, After Effects, Premiere Pro, Media Encoder, Substance 3D Designer and the required Creative Cloud shared components (partial coverage; see module notes).",
+    "summary": "File patching for Adobe applications validated on this machine: software modules for Photoshop, Illustrator, Bridge, Lightroom, After Effects, Premiere Pro, Media Encoder, Substance 3D Designer, Acrobat and the required Creative Cloud shared components (partial coverage; see module notes). Modules may declare an optional verified per-user companion that the framework ensures silently after a successful apply.",
     "apps": [
       {
         "id": "adobe.photoshop",
@@ -47,6 +47,10 @@
       {
         "id": "adobe.substance-3d-designer",
         "name": "Adobe Substance 3D Designer"
+      },
+      {
+        "id": "adobe.acrobat",
+        "name": "Adobe Acrobat"
       }
     ],
     "notes": [
@@ -93,13 +97,13 @@
     },
     {
       "path": "bin/GenP.Framework.FilePatch.dll",
-      "sha256": "721cdf0f6e6e47bff1f4b806c5efa748005fa4aeabce319173d5fbcce9b2d5c9",
-      "size": 93184
+      "sha256": "ffa519d30cfeace9c7412a1528edb18dfe67bb7500283a8050ff0a00f9f76cb1",
+      "size": 98304
     },
     {
       "path": "bin/GenP.Framework.FilePatch.pdb",
-      "sha256": "62778b354a4b2b96acec2508188c17ec82c1cb33dea21cc57a58edd2377e08f0",
-      "size": 28356
+      "sha256": "c368f125e5f6c4dde3ffd3b77301300c05077eccd953a602bdb4be7ae3fe005c",
+      "size": 29652
     },
     {
       "path": "bin/Patchbay.Host.Abstractions.dll",

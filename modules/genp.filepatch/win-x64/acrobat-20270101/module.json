@@ -1,0 +1,53 @@
+{
+  "envelope": "patchbay.module/1",
+  "id": "acrobat-20270101",
+  "section": "acrobat",
+  "releaseDate": "2027-01-01",
+  "displayName": "Adobe Acrobat · 2027-01-01",
+  "publisher": {
+    "id": "patchbay-community",
+    "name": "Patchbay Community"
+  },
+  "requires": {
+    "framework": {
+      "id": "genp.filepatch",
+      "api": ">=1.0.0 <2.0.0"
+    },
+    "payloadSchema": "genp.filepatch.profile-pack/1"
+  },
+  "targetKinds": [
+    "file.pe"
+  ],
+  "targetPlatform": "win-x64",
+  "apps": [
+    {
+      "id": "adobe.acrobat",
+      "name": "Adobe Acrobat",
+      "builds": [
+        "26.3.22210.0",
+        "1.17.0.7"
+      ]
+    }
+  ],
+  "payload": {
+    "entry": "payload/pack.json"
+  },
+  "files": [
+    {
+      "path": "payload/pack.json",
+      "sha256": "a925d8395ca0af4e03436dfa3cd80d5ff07758a5bf276624d61742a5792cbf07",
+      "size": 7524
+    },
+    {
+      "path": "companion.json",
+      "sha256": "574f8741462520107e59bcc2c1869866d49d061c71c323196b78b4cfd6b42f28",
+      "size": 346
+    },
+    {
+      "path": "helper/AcrobatSplashGuard.exe",
+      "sha256": "5e326fc119b6174471cac33eb063d10cb9dae804622a579fbbc2ea8ad2eadc45",
+      "size": 14336
+    }
+  ],
+  "createdUtc": "2026-12-31T17:47:34Z"
+}

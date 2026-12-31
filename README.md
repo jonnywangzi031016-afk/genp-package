@@ -27,13 +27,13 @@ The complete legal notice, including third-party material and licensing scope, i
 
 ## Latest package set
 
-- Package release/manifest version: **0.2.7**
-- Catalog revision: **48**
-- Software modules: **9**
-- Profiles: **51**
+- Package release/manifest version: **0.2.11**
+- Catalog revision: **49**
+- Software modules: **10**
+- Profiles: **57**
 - Target host platform: **win-x64**
-- Framework: `genp.filepatch` version `1.2.0` (`genp.filepatch-1.2.0-win-x64.pbfw`)
-- Creative Cloud auto-discovery: when the Creative Cloud module is scanned, framework `1.2.0` automatically includes the machine-wide shared Adobe directories on both 64-bit and 32-bit Program Files paths. Users do not need to add C:\ shared-component paths to the scan box.
+- Framework: `genp.filepatch` version `1.4.0` (`genp.filepatch-1.4.0-win-x64.pbfw`)
+- Creative Cloud auto-discovery: when the Creative Cloud module is scanned, framework `1.4.0` automatically includes the machine-wide shared Adobe directories on both 64-bit and 32-bit Program Files paths. Users do not need to add C:\ shared-component paths to the scan box.
 
 ## Repository layout
 
@@ -44,9 +44,10 @@ USAGE.md
 README.md
 packages-manifest.json
 frameworks/
-  genp.filepatch-1.2.0-win-x64.pbfw
-  genp.filepatch/win-x64/1.2.0/          # unpacked framework container
+  genp.filepatch-1.4.0-win-x64.pbfw
+  genp.filepatch/win-x64/1.4.0/          # unpacked framework container
 modules/
+  acrobat-20270101.pbmd
   after-effects-20261227.pbmd
   bridge-20261227.pbmd
   creative-cloud-20261227.pbmd
@@ -57,6 +58,8 @@ modules/
   premiere-pro-20261227.pbmd
   substance-3d-designer-20261227.pbmd
   genp.filepatch/win-x64/                # unpacked module packages
+tools/
+  acrobat-splash-guard/                  # optional: closes Acrobat's stuck startup info window
 ```
 
 Module archive names intentionally contain only `<software>-<YYYYMMDD>.pbmd`.
@@ -65,6 +68,7 @@ Module archive names intentionally contain only `<software>-<YYYYMMDD>.pbmd`.
 
 | Module package | Software | Profiles | Verification and coverage |
 |---|---|---:|---|
+| `acrobat-20270101.pbmd` | Adobe Acrobat | 6 | New exact profiles for Acrobat 26.3.22210.0 (`Acrobat.dll`, `acrodistdll.dll`, `acrotray.exe`, `AdobeCollabSync.exe`) and its NGL 1.17.0.7 helpers (`adobe_licensing_wf_acro.exe`, `adobe_licensing_wf_helper_acro.exe`). The GenP-Auto exact-build rules reproduced the reviewed patched SHA-256 for all six files; the patched live installation launched to the normal home screen with no subscription prompt. The module also carries a verified silent companion (`companion.json` + `helper/AcrobatSplashGuard.exe`) that framework 1.4.0 installs and starts automatically after a successful apply. PDF editing was not exercised. |
 | `after-effects-20261227.pbmd` | Adobe After Effects | 5 | Inherited reviewed profile; installed build 27.0.1.10 matched reviewed patched output and exact plan was verified. |
 | `bridge-20261227.pbmd` | Adobe Bridge | 1 | Inherited reviewed profile; installed build 17.0.2.16 matched reviewed patched output. |
 | `creative-cloud-20261227.pbmd` | Adobe Creative Cloud shared components | 9 | Required shared dependency. New exact `HDpim.dll 6.11.1.6` profile covers the recovered Adobe-signed original and the verified patched output; other listed component profiles remain exact-build limited. |
@@ -75,17 +79,23 @@ Module archive names intentionally contain only `<software>-<YYYYMMDD>.pbmd`.
 | `premiere-pro-20261227.pbmd` | Adobe Premiere Pro | 8 | Inherited reviewed profiles; installed build 27.0.1.7 matched reviewed patched output. |
 | `substance-3d-designer-20261227.pbmd` | Adobe Substance 3D Designer | 1 | New exact profile for build 16.1.2. Output hash verified and local runtime test opened graph editor and 3D/2D views without licensing popup. |
 
-These are the modules checked against software installed on the maintainer's machine. Adobe Illustrator 2027 was reinstated with only the two profiles verified against the installed build; Acrobat, InDesign and other unverified inherited modules remain removed. Creative Cloud is retained because shared Adobe components depend on it. Its `HDpim 6.11.1.6` exact profile was recovered by inverting the archived x86 patch on the installed file: the reconstructed original validates with a valid Adobe Inc. Authenticode signature, and reapplying the three rules reproduces the installed modified SHA-256 exactly. Coverage is still limited to the recorded hashes and versions.
+These are the modules checked against software installed on the maintainer's machine. Adobe Illustrator 2027 was reinstated with only the two profiles verified against the installed build, and Adobe Acrobat was reinstated with six exact profiles for the installed 26.3.22210.0 build and its 1.17.0.7 NGL helpers; InDesign and other unverified inherited modules remain removed. Creative Cloud is retained because shared Adobe components depend on it. Its `HDpim 6.11.1.6` exact profile was recovered by inverting the archived x86 patch on the installed file: the reconstructed original validates with a valid Adobe Inc. Authenticode signature, and reapplying the three rules reproduces the installed modified SHA-256 exactly. Coverage is still limited to the recorded hashes and versions.
+
+### Optional helper: Acrobat Splash Guard
+
+`tools/acrobat-splash-guard/` is an optional companion for the `acrobat-20270101` module. With the exact-build patch, Acrobat 26.3.22210.0 may leave its startup info window on "Getting subscription..." ("正在获取订阅...") until that window is closed; the normal Acrobat window is already available behind it. The guard is a small user-mode watcher that sends `WM_CLOSE` to that specific Acrobat window only: a visible top-level window of an `Acrobat.exe` process whose title looks like `About Adobe Acrobat 26.0` / `关于 Adobe Acrobat 26.0` and is not the main `Adobe Acrobat (64-bit)` window (`AcrobatSDIWindow`). It does not modify, inject into, or add any bytes to Acrobat, so the hash-verified patch output is unchanged.
+
+The helper is installed automatically by framework `genp.filepatch` 1.4.0 after a successful apply of the Acrobat module (including `AlreadyApplied`). The module carries `companion.json` and the hash-verified `helper\AcrobatSplashGuard.exe`; the framework copies it to `%LOCALAPPDATA%\Programs\AcrobatSplashGuard`, registers `HKCU\Software\Microsoft\Windows\CurrentVersion\Run\AcrobatSplashGuard` = `"<exe>" --resident`, and starts it hidden. No extra install step, shortcut, or click is required from the user. The helper is a silent WinExe with no console, tray icon or window; it uses an event-driven WinEvent hook, stays resident so every normal Acrobat launch (original shortcuts, Start Menu, PDF) is covered, and uses about 0.16% of one CPU core or less when idle (measured 15.6 ms CPU per 10 s with Acrobat closed; 0 ms per 10 s with Acrobat open; working set 19-24 MB). If no startup info window appears it does nothing. `tools\acrobat-splash-guard\Uninstall.cmd` stops and removes it; `Install.cmd` remains only as a manual fallback. Log: `%LOCALAPPDATA%\AcrobatSplashGuard\guard.log`. Modules without `companion.json` are unaffected by the framework change.
 
 ## Quick start
 
 1. Download/clone this repository separately from Patchbay. For normal use, install Patchbay **v0.2.0 or newer** from its own repository.
 2. Optionally verify files using the PowerShell snippet in [USAGE.md](USAGE.md#4-verify-the-download-recommended).
-3. In Patchbay open **Manage... → Frameworks → Add Framework...** and select `frameworks/genp.filepatch-1.2.0-win-x64.pbfw`.
+3. In Patchbay open **Manage... → Frameworks → Add Framework...** and select `frameworks/genp.filepatch-1.4.0-win-x64.pbfw`.
 4. Open **Manage... → Software Modules → Add Software Modules...** and multi-select the `.pbmd` files you need. Keep Patchbay's unsigned-development-packages option enabled because these packages are unsigned.
 5. Review admitted modules and application selections, then scan only software you are authorized to modify. Review every plan and keep backups/receipts until you confirm normal application behavior.
 
-Creative Cloud shared components commonly live under `C:\Program Files\Common Files\Adobe` and `C:\Program Files (x86)\Common Files\Adobe`, even when the other Adobe applications are installed on another drive. Framework **1.2.0** adds those standard locations automatically for the Creative Cloud module, so a scan rooted only at an application folder such as `D:\Software\Adobe` still reports Creative Cloud targets.
+Creative Cloud shared components commonly live under `C:\Program Files\Common Files\Adobe` and `C:\Program Files (x86)\Common Files\Adobe`, even when the other Adobe applications are installed on another drive. Framework **1.4.0** keeps the automatic Creative Cloud shared-location discovery and adds `adobe.acrobat` to the framework scope so the Acrobat module can be admitted; a scan rooted only at an application folder such as `D:\Software\Adobe` still reports Creative Cloud targets.
 
 See **[USAGE.md](USAGE.md)** for full desktop/CLI instructions, integrity checking, rollback, coverage notes, and troubleshooting.
 

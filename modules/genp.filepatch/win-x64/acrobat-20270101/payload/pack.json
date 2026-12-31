@@ -1,0 +1,148 @@
+{
+  "schema": "genp.filepatch.profile-pack/1",
+  "source": "Adobe Acrobat software module acrobat-20270101; split from catalog.json revision 49",
+  "profiles": [
+    {
+      "id": "acrobat.dll|26.3.22210.0",
+      "fileName": "Acrobat.dll",
+      "pathSuffix": "",
+      "version": "26.3.22210.0",
+      "originalSha256": "0E253BB427DDE852EA6F5E2059C588F5CC59E456C69B2A528AB1010BD639E719",
+      "patchedSha256": "D383D80262F0C7BF7B18AAE7DFCEEE7D96DB8EACB2EF5912F16C5958A98260F4",
+      "rules": [
+        {
+          "name": "Acrobat3",
+          "find": "6685C0741A6685??0F85??020000",
+          "replace": "6685C090906685??0F85??020000"
+        }
+      ],
+      "textRules": [],
+      "evidence": "Patchbay review 2027-01-01 on installed Adobe Acrobat 26.3.22210.0 (D:\\Software\\Adobe\\Acrobat DC). Original SHA-256 equals the GenP-Auto upstream config.ini (ConfigVer 4.2.2.20) [ExactBuilds] record for acrobat.dll|26.3.22210.0. GenP-Auto version-gated list: Acrobat3, Acrobat6, Acrobat7, Good1; shipped EnableGood1=0 disables Good1 and Acrobat6/Acrobat7 match zero times in this build, so the effective reviewed edit set is Acrobat3 (1 match). Patching the installed file reproduced the GenP-Auto exact patched SHA-256. Runtime launch validation pending.",
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [],
+      "appId": "adobe.acrobat"
+    },
+    {
+      "id": "acrodistdll.dll|26.3.22210.0",
+      "fileName": "acrodistdll.dll",
+      "pathSuffix": "",
+      "version": "26.3.22210.0",
+      "originalSha256": "295A89E8D47644827D1309803C912E2B48113BF42DB08D0DD3EE50EE4B780FE9",
+      "patchedSha256": "0DAAF93E6FE938B3426B8FB1DBCC5F74317794E684D66D56610AD71647D499F2",
+      "rules": [
+        {
+          "name": "Acrodist4",
+          "find": "00005072696E745F447269766572",
+          "replace": "0000B001906E745F447269766572"
+        },
+        {
+          "name": "AcroNew2",
+          "find": "C3488BC1C3CC488BC4",
+          "replace": "C3488BC1C3CCC3488B"
+        }
+      ],
+      "textRules": [],
+      "evidence": "Patchbay review 2027-01-01 on installed Adobe Acrobat 26.3.22210.0 (D:\\Software\\Adobe\\Acrobat DC). Original and patched SHA-256 equal the GenP-Auto [ExactBuilds] record for acrodistdll.dll|26.3.22210.0. Effective rules from the version-gated list (Acrodist4, AcroNew, AcroNew2): Acrodist4 (1 match) and AcroNew2 (1 match); AcroNew matches zero times. Patched output equals the GenP-Auto exact patched SHA-256.",
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [],
+      "appId": "adobe.acrobat"
+    },
+    {
+      "id": "acrotray.exe|26.3.22210.0",
+      "fileName": "acrotray.exe",
+      "pathSuffix": "",
+      "version": "26.3.22210.0",
+      "originalSha256": "FF65B6F7F0893BDC6457A297AA68DCF202B363B8995897489B733400D0B17E1A",
+      "patchedSha256": "72A58CCB8DB537803B86E740DD80C64CBB330B384AE07312D884DFE993DA6209",
+      "rules": [
+        {
+          "name": "AcroNew2",
+          "find": "C3488BC1C3CC488BC4",
+          "replace": "C3488BC1C3CCC3488B"
+        }
+      ],
+      "textRules": [],
+      "evidence": "Patchbay review 2027-01-01 on installed Adobe Acrobat 26.3.22210.0 (D:\\Software\\Adobe\\Acrobat DC). Original and patched SHA-256 equal the GenP-Auto [ExactBuilds] record for acrotray.exe|26.3.22210.0. Effective rule from the version-gated list (AcroNew, AcroNew2): AcroNew2 (1 match); AcroNew matches zero times. Patched output equals the GenP-Auto exact patched SHA-256.",
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [],
+      "appId": "adobe.acrobat"
+    },
+    {
+      "id": "adobecollabsync.exe|26.3.22210.0",
+      "fileName": "AdobeCollabSync.exe",
+      "pathSuffix": "",
+      "version": "26.3.22210.0",
+      "originalSha256": "922D0DC5E34ACCFCCA36D68B5BB3BAC56DFE80959236F947B4DC30D518D36EE5",
+      "patchedSha256": "4994802F426877E5FA1448BD4E30291A5997E92FEED96B3E8978B0016EDCE0C8",
+      "rules": [
+        {
+          "name": "Banner2",
+          "find": "000000000000000072656C6174696F6E",
+          "replace": "000000000000000078656C6174696F6E"
+        },
+        {
+          "name": "ValidateLicense2",
+          "find": "83F8040F95C281C293010000",
+          "replace": "83F8040F95C2BA0000000090"
+        }
+      ],
+      "textRules": [],
+      "evidence": "Patchbay review 2027-01-01 on installed Adobe Acrobat 26.3.22210.0 (D:\\Software\\Adobe\\Acrobat DC). Original and patched SHA-256 equal the GenP-Auto [ExactBuilds] record for adobecollabsync.exe|26.3.22210.0. Effective rules from the version-gated list (Banner2, Profile2, ValidateLicense2): Banner2 (1 match) and ValidateLicense2 (1 match); Profile2 matches zero times. Patched output equals the GenP-Auto exact patched SHA-256.",
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [],
+      "appId": "adobe.acrobat"
+    },
+    {
+      "id": "adobe_licensing_wf_acro.exe|1.17.0.7",
+      "fileName": "adobe_licensing_wf_acro.exe",
+      "pathSuffix": "",
+      "version": "1.17.0.7",
+      "originalSha256": "60AFD41BFDB8F5C09D0EF9B3A503096ED50690846EBFDDD890FD5136A2B7EA8F",
+      "patchedSha256": "599295DC61BF4D3504659318B2CB0D568BF8441972AA1D51B07554D1A1290F48",
+      "rules": [
+        {
+          "name": "Acro_WF_B2",
+          "find": "0500CCCCCCCCCCCCCCCC48895C241048896C2418488974242057415641574883EC60488B",
+          "replace": "B801000000C3909090909090909090909090909090909090909090909090909090909090"
+        }
+      ],
+      "textRules": [],
+      "evidence": "Patchbay review 2027-01-01 on installed Adobe Acrobat 26.3.22210.0 (D:\\Software\\Adobe\\Acrobat DC). NGL helper build 1.17.0.7. Original and patched SHA-256 equal the GenP-Auto [ExactBuilds] record for adobe_licensing_wf_acro.exe|1.17.0.7. Effective rule from the version-gated list (Acro_WF_A, Acro_WF_B, Acro_WF_B2): Acro_WF_B2 (1 match); Acro_WF_A and Acro_WF_B match zero times. Patched output equals the GenP-Auto exact patched SHA-256.",
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [],
+      "appId": "adobe.acrobat"
+    },
+    {
+      "id": "adobe_licensing_wf_helper_acro.exe|1.17.0.7",
+      "fileName": "adobe_licensing_wf_helper_acro.exe",
+      "pathSuffix": "",
+      "version": "1.17.0.7",
+      "originalSha256": "872035DF05EF7587B55CB09BC250ACCE3132A505C686E8DC565C9F70014F70DB",
+      "patchedSha256": "7B75941D6F0D54048E9B8E41900C1C36012FFE57E1213223BA408553346601A8",
+      "rules": [
+        {
+          "name": "Acro_Helper2",
+          "find": "48895C240848896C24104889742418574883EC20498BF1418BE8488BFA488BD9E8??????",
+          "replace": "B801000000C3909090909090909090909090909090909090909090909090909090909090"
+        }
+      ],
+      "textRules": [],
+      "evidence": "Patchbay review 2027-01-01 on installed Adobe Acrobat 26.3.22210.0 (D:\\Software\\Adobe\\Acrobat DC). NGL helper build 1.17.0.7. Original and patched SHA-256 equal the GenP-Auto [ExactBuilds] record for adobe_licensing_wf_helper_acro.exe|1.17.0.7. Effective rule from the version-gated list (Acro_Helper, Acro_Helper2): Acro_Helper2 (1 match); Acro_Helper matches zero times. Patched output equals the GenP-Auto exact patched SHA-256.",
+      "experimental": false,
+      "rebaseMachine": 0,
+      "rebaseLayoutSha256": "",
+      "rebaseAnchors": [],
+      "appId": "adobe.acrobat"
+    }
+  ]
+}

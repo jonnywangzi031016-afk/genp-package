@@ -1,0 +1,9 @@
+{
+  "schema": "patchbay.companion/1",
+  "processName": "AcrobatSplashGuard",
+  "executable": "helper/AcrobatSplashGuard.exe",
+  "sha256": "5e326fc119b6174471cac33eb063d10cb9dae804622a579fbbc2ea8ad2eadc45",
+  "arguments": "--resident",
+  "installDirectory": "%LOCALAPPDATA%\\Programs\\AcrobatSplashGuard",
+  "runValueName": "AcrobatSplashGuard"
+}

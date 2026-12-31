@@ -1,11 +1,11 @@
 {
   "product": "genp-package",
-  "version": "0.2.7",
-  "builtUtc": "2026-12-31T14:59:01.017749+00:00",
+  "version": "0.2.11",
+  "builtUtc": "2026-12-31T18:15:32.449247+00:00",
   "kind": "separate-frameworks-and-software-modules",
   "moduleClassification": "software-name",
-  "catalogRevision": 48,
-  "profileCount": 51,
+  "catalogRevision": 49,
+  "profileCount": 57,
   "files": [
     {
       "file": "DISCLAIMER.md",
@@ -19,48 +19,53 @@
     },
     {
       "file": "README.md",
-      "bytes": 10560,
-      "sha256": "6b5d476edb9fea03eea12dc43d52b52efc8194964f666bc9d363685e8b47b3e7"
+      "bytes": 13500,
+      "sha256": "51359e985b089b53a0494e9c15b386ed34bcb54e72cca332d9261ecaea3313ee"
     },
     {
       "file": "USAGE.md",
-      "bytes": 17752,
-      "sha256": "d37ddfc584cc7f6892229b738a2383513895309d8ebc3152207f10397ab5627a"
+      "bytes": 23903,
+      "sha256": "079e18379b9cd4e9f11d6cc0a5cd7c770e8bc32055fd1db978fd210e72cc7ec8"
     },
     {
-      "file": "frameworks/genp.filepatch-1.2.0-win-x64.pbfw",
-      "bytes": 97119,
-      "sha256": "53c53354073fd1f49b29284cc53edc86f60e546a1aef26cbe025ef14347bf619"
+      "file": "frameworks/genp.filepatch-1.4.0-win-x64.pbfw",
+      "bytes": 100037,
+      "sha256": "756873337cb57737503db81e4573913bc6c3e428b49670f4ed00d7bcea66b317"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.2.0/bin/GenP.Framework.FilePatch.deps.json",
+      "file": "frameworks/genp.filepatch/win-x64/1.4.0/bin/GenP.Framework.FilePatch.deps.json",
       "bytes": 909,
       "sha256": "0866de5039e829c353a34d71ecb2d6c66192639e9e46d379a72ffd4c6e67b253"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.2.0/bin/GenP.Framework.FilePatch.dll",
-      "bytes": 93184,
-      "sha256": "721cdf0f6e6e47bff1f4b806c5efa748005fa4aeabce319173d5fbcce9b2d5c9"
+      "file": "frameworks/genp.filepatch/win-x64/1.4.0/bin/GenP.Framework.FilePatch.dll",
+      "bytes": 98304,
+      "sha256": "ffa519d30cfeace9c7412a1528edb18dfe67bb7500283a8050ff0a00f9f76cb1"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.2.0/bin/GenP.Framework.FilePatch.pdb",
-      "bytes": 28356,
-      "sha256": "62778b354a4b2b96acec2508188c17ec82c1cb33dea21cc57a58edd2377e08f0"
+      "file": "frameworks/genp.filepatch/win-x64/1.4.0/bin/GenP.Framework.FilePatch.pdb",
+      "bytes": 29652,
+      "sha256": "c368f125e5f6c4dde3ffd3b77301300c05077eccd953a602bdb4be7ae3fe005c"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.2.0/bin/Patchbay.Host.Abstractions.dll",
+      "file": "frameworks/genp.filepatch/win-x64/1.4.0/bin/Patchbay.Host.Abstractions.dll",
       "bytes": 82432,
       "sha256": "ac80de36e1e2482d64a52acabd5d72125cb6e5bec775e9b677f144d104141ab2"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.2.0/bin/Patchbay.Host.Abstractions.pdb",
+      "file": "frameworks/genp.filepatch/win-x64/1.4.0/bin/Patchbay.Host.Abstractions.pdb",
       "bytes": 22668,
       "sha256": "213c6538765a8d031f0d7287e5daa6b78fd3983356661f155a82980ae069d360"
     },
     {
-      "file": "frameworks/genp.filepatch/win-x64/1.2.0/framework.json",
-      "bytes": 3690,
-      "sha256": "dc8be0afa9400a07fe5494c4722ce960524df175defcea29fa0ed0aae783af20"
+      "file": "frameworks/genp.filepatch/win-x64/1.4.0/framework.json",
+      "bytes": 3905,
+      "sha256": "4f434ada892f3384480bb35db608c0a0d9518132afd55ee9944d2a55ac83622b"
+    },
+    {
+      "file": "modules/acrobat-20270101.pbmd",
+      "bytes": 10005,
+      "sha256": "fcf6ae8943ddb4d88690f10a1680b5194b9daaec9811fb74c3650cecfd0c5d64"
     },
     {
       "file": "modules/after-effects-20261227.pbmd",
@@ -76,6 +81,26 @@
       "file": "modules/creative-cloud-20261227.pbmd",
       "bytes": 6203,
       "sha256": "d96316424855faa9d5054394dd308d53524ea3ff8a5b6eb9b742cc3930e7624d"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/acrobat-20270101/companion.json",
+      "bytes": 346,
+      "sha256": "574f8741462520107e59bcc2c1869866d49d061c71c323196b78b4cfd6b42f28"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/acrobat-20270101/helper/AcrobatSplashGuard.exe",
+      "bytes": 14336,
+      "sha256": "5e326fc119b6174471cac33eb063d10cb9dae804622a579fbbc2ea8ad2eadc45"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/acrobat-20270101/module.json",
+      "bytes": 1268,
+      "sha256": "f3ca910c685be6911a037cd9706715689a540c031271e745d195a538cfe14bde"
+    },
+    {
+      "file": "modules/genp.filepatch/win-x64/acrobat-20270101/payload/pack.json",
+      "bytes": 7524,
+      "sha256": "a925d8395ca0af4e03436dfa3cd80d5ff07758a5bf276624d61742a5792cbf07"
     },
     {
       "file": "modules/genp.filepatch/win-x64/after-effects-20261227/module.json",
@@ -196,6 +221,46 @@
       "file": "modules/substance-3d-designer-20261227.pbmd",
       "bytes": 1742,
       "sha256": "96df0d5fbed4f77c61072c442a1c781fe62f878d96ae0f1f3be6d29a79642190"
+    },
+    {
+      "file": "tools/acrobat-splash-guard/AcrobatSplashGuard.cs",
+      "bytes": 22852,
+      "sha256": "dbddceefde70b953761769ae5464443c11fd50c34cfff535806605291dc77583"
+    },
+    {
+      "file": "tools/acrobat-splash-guard/AcrobatSplashGuard.exe",
+      "bytes": 14336,
+      "sha256": "5e326fc119b6174471cac33eb063d10cb9dae804622a579fbbc2ea8ad2eadc45"
+    },
+    {
+      "file": "tools/acrobat-splash-guard/Install.cmd",
+      "bytes": 91,
+      "sha256": "16b62128fa7df766dedda7f2f48152ed987d41b360327a4dc03727b64158ca20"
+    },
+    {
+      "file": "tools/acrobat-splash-guard/Install.ps1",
+      "bytes": 2046,
+      "sha256": "6f2f9ad86f4a94785fe30c7d04185034f846799c76d084efa853e96deaf39c3c"
+    },
+    {
+      "file": "tools/acrobat-splash-guard/README.md",
+      "bytes": 8885,
+      "sha256": "b3781ebf6bdc74deb41fb435859b6b9b853c53ef7d05b9cbdc26be86cffa9c70"
+    },
+    {
+      "file": "tools/acrobat-splash-guard/Uninstall.cmd",
+      "bytes": 93,
+      "sha256": "01865187986fd4387c8bd275dc7df63a5ae4fed924d96515ab7f6fec21ce580b"
+    },
+    {
+      "file": "tools/acrobat-splash-guard/Uninstall.ps1",
+      "bytes": 1304,
+      "sha256": "7a6d00f6044d795f18f0a4fb037070b27932e99708a9c375617a58393ebca9eb"
+    },
+    {
+      "file": "tools/acrobat-splash-guard/build.ps1",
+      "bytes": 830,
+      "sha256": "419410e136a6175c4f2944f463d8c30a08156624ff4415ed8d25ae4bd189054b"
     }
   ]
 }
